@@ -293,6 +293,18 @@ body{
 @media(max-width:560px){
   .em-rules{grid-template-columns:1fr}
 }
+
+/* ── Activity pills (rotina links) ── */
+.em-act-pill{
+  display:block;font-size:.72rem;padding:3px 6px;border-radius:6px;
+  font-weight:700;text-align:left;text-decoration:none;
+  transition:filter .15s,transform .12s;
+  position:relative;
+}
+.em-act-pill:hover{filter:brightness(.92);transform:translateX(2px)}
+.em-act-pill::after{
+  content:"↗";font-size:.6rem;margin-left:3px;opacity:.5;
+}
 </style>
 </head>
 <body>
@@ -1064,82 +1076,121 @@ body{
 
   <!-- ══ ROTINA ══ -->
   <div class="em-section" id="em-rotina">
-    <div class="em-info focus" style="margin-bottom:18px"><div class="em-info-ico">📅</div><div><div class="em-info-title">90 minutos por dia — divididos com intenção</div><div class="em-info-text">Cada dia tem um foco dominante, mas mantém o equilíbrio das habilidades. Consistência bate intensidade — sempre.</div></div></div>
+    <div class="em-info focus" style="margin-bottom:18px"><div class="em-info-ico">📅</div><div><div class="em-info-title">90 minutos por dia — divididos com intenção</div><div class="em-info-text">Cada dia tem um foco dominante, mas mantém o equilíbrio das habilidades. Clique em qualquer atividade para abrir o recurso. Consistência bate intensidade — sempre.</div></div></div>
+
+    <!-- LEGEND -->
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;align-items:center">
+      <span style="font-family:'Kalam';font-size:.72rem;color:var(--ink-soft);font-weight:700;margin-right:4px">Clique nas atividades →</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#E7F1F7;color:#3B7EA1;font-family:'Kalam';font-weight:700">🎧 Podcast</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#FBEAEA;color:#D64545;font-family:'Kalam';font-weight:700">🔤 Anki</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#F0EAF7;color:#8B6DB0;font-family:'Kalam';font-weight:700">✍️ Journal</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#E8F5EE;color:#3E9C6D;font-family:'Kalam';font-weight:700">🗣️ Shadowing</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#E8F5EE;color:#3E9C6D;font-family:'Kalam';font-weight:700">🤖 AI Chat</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;font-family:'Kalam';font-weight:700">📖 Leitura</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#E4F4F4;color:#2E9B9B;font-family:'Kalam';font-weight:700">⚙️ Gramática</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#E8F5EE;color:#3E9C6D;font-family:'Kalam';font-weight:700">📞 Tutor</span>
+      <span style="font-size:.7rem;padding:2px 9px;border-radius:20px;background:#E7F1F7;color:#3B7EA1;font-family:'Kalam';font-weight:700">🎬 Série/Filme</span>
+    </div>
+
     <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:20px">
+
+      <!-- MON -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Mon</div>
         <span class="chip" style="--c:#3B7EA1;font-size:.65rem;padding:2px 8px">Listening</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎧 Podcast 30min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Journal 15min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎬 Série 30min</div>
+          <a href="#" onclick="emShowLinks('podcast');return false;" class="em-act-pill" style="color:#3B7EA1;background:#E7F1F7">🎧 Podcast 30min</a>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="em-act-pill" style="color:#D64545;background:#FBEAEA">🔤 Anki 15min</a>
+          <a href="#" onclick="emShowLinks('journal');return false;" class="em-act-pill" style="color:#8B6DB0;background:#F0EAF7">✍️ Journal 15min</a>
+          <a href="#" onclick="emShowLinks('series');return false;" class="em-act-pill" style="color:#3B7EA1;background:#E7F1F7">🎬 Série 30min</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
       </div>
+
+      <!-- TUE -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Tue</div>
         <span class="chip" style="--c:#3E9C6D;font-size:.65rem;padding:2px 8px">Speaking</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">🗣️ Shadowing 30min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">🤖 AI Chat 30min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Journal 15min</div>
+          <a href="#" onclick="emShowLinks('shadowing');return false;" class="em-act-pill" style="color:#3E9C6D;background:#E8F5EE">🗣️ Shadowing 30min</a>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="em-act-pill" style="color:#D64545;background:#FBEAEA">🔤 Anki 15min</a>
+          <a href="#" onclick="emShowLinks('aichat');return false;" class="em-act-pill" style="color:#3E9C6D;background:#E8F5EE">🤖 AI Chat 30min</a>
+          <a href="#" onclick="emShowLinks('journal');return false;" class="em-act-pill" style="color:#8B6DB0;background:#F0EAF7">✍️ Journal 15min</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
       </div>
+
+      <!-- WED -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Wed</div>
         <span class="chip" style="--c:#CF9126;font-size:.65rem;padding:2px 8px">Reading</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#CF9126;background:#FBF2DF">📖 Artigo 20min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#2E9B9B;background:#E4F4F4">⚙️ Grammar 20min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Summary 20min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎧 Podcast 15min</div>
+          <a href="#" onclick="emShowLinks('reading');return false;" class="em-act-pill" style="color:#CF9126;background:#FBF2DF">📖 Artigo 20min</a>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="em-act-pill" style="color:#D64545;background:#FBEAEA">🔤 Anki 15min</a>
+          <a href="#" onclick="emShowLinks('grammar');return false;" class="em-act-pill" style="color:#2E9B9B;background:#E4F4F4">⚙️ Grammar 20min</a>
+          <a href="#" onclick="emShowLinks('journal');return false;" class="em-act-pill" style="color:#8B6DB0;background:#F0EAF7">✍️ Summary 20min</a>
+          <a href="#" onclick="emShowLinks('podcast');return false;" class="em-act-pill" style="color:#3B7EA1;background:#E7F1F7">🎧 Podcast 15min</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
       </div>
+
+      <!-- THU -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Thu</div>
         <span class="chip" style="--c:#3E9C6D;font-size:.65rem;padding:2px 8px">Speaking</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">🗣️ Shadowing 30min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">📞 Tutor 45min</div>
+          <a href="#" onclick="emShowLinks('shadowing');return false;" class="em-act-pill" style="color:#3E9C6D;background:#E8F5EE">🗣️ Shadowing 30min</a>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="em-act-pill" style="color:#D64545;background:#FBEAEA">🔤 Anki 15min</a>
+          <a href="#" onclick="emShowLinks('tutor');return false;" class="em-act-pill" style="color:#3E9C6D;background:#E8F5EE">📞 Tutor 45min</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
       </div>
+
+      <!-- FRI -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Fri</div>
         <span class="chip" style="--c:#8B6DB0;font-size:.65rem;padding:2px 8px">Writing</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎧 Podcast 30min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Essay 30min</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#2E9B9B;background:#E4F4F4">⚙️ Revisão 15min</div>
+          <a href="#" onclick="emShowLinks('podcast');return false;" class="em-act-pill" style="color:#3B7EA1;background:#E7F1F7">🎧 Podcast 30min</a>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="em-act-pill" style="color:#D64545;background:#FBEAEA">🔤 Anki 15min</a>
+          <a href="#" onclick="emShowLinks('writing');return false;" class="em-act-pill" style="color:#8B6DB0;background:#F0EAF7">✍️ Essay 30min</a>
+          <a href="#" onclick="emShowLinks('grammar');return false;" class="em-act-pill" style="color:#2E9B9B;background:#E4F4F4">⚙️ Revisão 15min</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
       </div>
+
+      <!-- SAT -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Sat</div>
         <span class="chip" style="--c:#D64545;font-size:.65rem;padding:2px 8px">Imersão</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎬 Filme 90min</div>
+          <a href="#" onclick="emShowLinks('filme');return false;" class="em-act-pill" style="color:#3B7EA1;background:#E7F1F7">🎬 Filme 90min</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
       </div>
+
+      <!-- SUN -->
       <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
         <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Sun</div>
         <span class="chip" style="--c:#b9a884;font-size:.65rem;padding:2px 8px">Review</span>
         <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:var(--ink-soft);background:var(--paper2)">🧘 Passivo</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki revisão</div>
-          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#CF9126;background:#FBF2DF">📖 Leitura leve</div>
+          <a href="#" onclick="emShowLinks('passivo');return false;" class="em-act-pill" style="color:var(--ink-soft);background:var(--paper2)">🧘 Passivo</a>
+          <a href="https://apps.ankiweb.net" target="_blank" rel="noopener" class="em-act-pill" style="color:#D64545;background:#FBEAEA">🔤 Anki revisão</a>
+          <a href="#" onclick="emShowLinks('reading');return false;" class="em-act-pill" style="color:#CF9126;background:#FBF2DF">📖 Leitura leve</a>
         </div>
         <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">~45 min</div>
       </div>
+
+    </div><!-- /week grid -->
+
+    <!-- RESOURCE PANEL -->
+    <div id="em-res-panel" style="display:none;margin-bottom:20px">
+      <div style="background:#fff;border:2px solid var(--line);border-radius:18px;padding:22px 24px;position:relative">
+        <button onclick="document.getElementById('em-res-panel').style.display='none'" style="position:absolute;top:14px;right:14px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--ink-soft);line-height:1">✕</button>
+        <div id="em-res-content"></div>
+      </div>
     </div>
+
     <div class="em-info warn"><div class="em-info-ico">⚡</div><div><div class="em-info-title">O mínimo que nunca pode faltar</div><div class="em-info-text">Mesmo nos dias ruins: <b>15 min de Anki</b> + <b>10 min de áudio</b>. Consistência bate intensidade — sempre.</div></div></div>
   </div>
 
@@ -1324,6 +1375,169 @@ body{
 <script>
 // No print, abre todas as respostas automaticamente
 window.addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+
+/* ── Resource panel data ── */
+const EM_LINKS = {
+  podcast: {
+    icon: '🎧', title: 'Podcasts — Sugestões para hoje',
+    color: '#3B7EA1', pale: '#E7F1F7',
+    tip: 'Ouça por 30 min em velocidade 0.9–1.0x. Anote 3 expressões novas no Anki.',
+    links: [
+      { label: '6 Minute English — BBC Learning English', url: 'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english', desc: 'B1+ · 6 min · Episódios diários, vocabulário temático' },
+      { label: 'All Ears English Podcast', url: 'https://www.allearsenglish.com', desc: 'B1+ · 15–20 min · Conversas naturais sobre cultura americana' },
+      { label: 'The Daily — New York Times', url: 'https://www.nytimes.com/column/the-daily', desc: 'B2 · 20–30 min · Jornalismo americano culto' },
+      { label: 'How I Built This — NPR', url: 'https://www.npr.org/series/490248027/how-i-built-this', desc: 'B2 · 40–60 min · Vocabulário executivo e empreendedorismo' },
+      { label: 'Lex Fridman Podcast', url: 'https://lexfridman.com/podcast', desc: 'B2+ · 60–180 min · IA, tech e ciência — vocabulário técnico avançado' },
+    ]
+  },
+  shadowing: {
+    icon: '🗣️', title: 'Shadowing — Onde encontrar material',
+    color: '#3E9C6D', pale: '#E8F5EE',
+    tip: 'Escolha um trecho de 30–60 segundos. Ouça → repita junto → sem áudio → grave-se → compare.',
+    links: [
+      { label: 'TED Talks — Browse by topic', url: 'https://www.ted.com/talks', desc: 'B2 · Transcrição completa disponível · Excelente para entonação' },
+      { label: 'YouGlish — Pronunciação em contexto real', url: 'https://youglish.com', desc: 'B1+ · Digite qualquer palavra e veja nativos usando em vídeos reais' },
+      { label: 'Elllo — Listening Lessons', url: 'https://www.elllo.org', desc: 'B1 · Diálogos com transcrição e áudio · Shadowing ideal' },
+      { label: 'Rachel\'s English — Pronunciation', url: 'https://rachelsenglish.com', desc: 'B1+ · Sons do inglês americano explicados em detalhe' },
+      { label: 'EnglishClass101 no YouTube', url: 'https://www.youtube.com/@EnglishClass101', desc: 'B1+ · Diálogos curtos com legendas — perfeito para shadowing' },
+    ]
+  },
+  journal: {
+    icon: '✍️', title: 'Journaling & Escrita — Ferramentas',
+    color: '#8B6DB0', pale: '#F0EAF7',
+    tip: 'Escreva 10 linhas sem traduzir. Cole no Claude depois e peça: "Correct my English and explain each mistake."',
+    links: [
+      { label: 'Claude — Corretor de inglês (este chat)', url: 'https://claude.ai', desc: 'Use o prompt: "Correct my English and explain each mistake naturally"' },
+      { label: 'Day One — Diário digital (iOS/Mac)', url: 'https://dayoneapp.com', desc: 'App de journaling com lembretes diários — ideal para consistência' },
+      { label: 'Notion — Diário de aprendizado', url: 'https://notion.so', desc: 'Crie um template com: data, expressões novas, journal entry, correções' },
+      { label: 'LanguageTool — Grammar checker', url: 'https://languagetool.org', desc: 'Gratuito · Detecta erros de gramática em inglês com explicações' },
+      { label: 'Grammarly', url: 'https://grammarly.com', desc: 'B2+ · Sugestões avançadas de estilo, tom e gramática' },
+    ]
+  },
+  aichat: {
+    icon: '🤖', title: 'AI Chat — Praticar Speaking & Writing',
+    color: '#3E9C6D', pale: '#E8F5EE',
+    tip: 'Prompt sugerido: "You are a native English speaker. Have a casual conversation with me about [topic]. If I make a grammatical mistake, gently correct me and show the right way."',
+    links: [
+      { label: 'Claude — claude.ai', url: 'https://claude.ai', desc: 'Melhor para conversas longas, roleplay de reuniões e correção de escrita' },
+      { label: 'ChatGPT', url: 'https://chat.openai.com', desc: 'Bom para simulações de entrevistas e prática de vocabulário' },
+      { label: 'Speak — App de conversação com IA', url: 'https://www.speak.com', desc: 'B1+ · Focado em speaking · Feedback de pronúncia em tempo real' },
+      { label: 'Elsa Speak — Pronúncia com IA', url: 'https://elsaspeak.com', desc: 'B1+ · IA especializada em pronúncia inglesa · Feedback instantâneo' },
+      { label: 'Pimsleur — Speaking first', url: 'https://www.pimsleur.com', desc: 'B1 · Método baseado em produção oral · Bom para desbloquear o speaking' },
+    ]
+  },
+  reading: {
+    icon: '📖', title: 'Leitura — Artigos & Livros',
+    color: '#CF9126', pale: '#FBF2DF',
+    tip: 'Leia sem traduzir. Se não entender mais de 3 palavras por parágrafo, o texto é muito difícil — escolha outro.',
+    links: [
+      { label: 'Morning Brew — Newsletter', url: 'https://www.morningbrew.com', desc: 'B2 · Negócios e tech · Linguagem jovem e informal · 5 min/dia' },
+      { label: 'BBC News — Learning English', url: 'https://www.bbc.com/learningenglish/english/features/news-report', desc: 'B1+ · Notícias simplificadas com vocabulário explicado' },
+      { label: 'Harvard Business Review', url: 'https://hbr.org', desc: 'B2+ · Vocabulário executivo premium · 1 artigo/semana com notas' },
+      { label: 'The Economist — Free articles', url: 'https://www.economist.com', desc: 'C1 · Inglês britânico formal · Excelente para análise crítica' },
+      { label: 'Readlang — Leitura com tradução inline', url: 'https://readlang.com', desc: 'Ferramenta: clique em palavras difíceis e elas viram flashcards Anki' },
+    ]
+  },
+  grammar: {
+    icon: '⚙️', title: 'Gramática — Revisão e Prática',
+    color: '#2E9B9B', pale: '#E4F4F4',
+    tip: 'Não estude gramática em listas — aprenda no contexto de frases reais. Revisar erros do seu journal é o melhor exercício.',
+    links: [
+      { label: 'British Council — Grammar exercises', url: 'https://learnenglish.britishcouncil.org/grammar', desc: 'B1–C1 · Explicações claras + exercícios interativos gratuitos' },
+      { label: 'Perfect English Grammar', url: 'https://www.perfect-english-grammar.com', desc: 'B1+ · Explicações diretas de cada estrutura com exemplos' },
+      { label: 'English Grammar in Use (Raymond Murphy)', url: 'https://www.cambridge.org/br/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-grammar-use-5th-edition', desc: 'B1–B2 · O livro de gramática mais recomendado do mundo' },
+      { label: 'Grammarly — Teclado gratuito', url: 'https://grammarly.com', desc: 'Use no celular e computador — aprende com seus próprios erros' },
+      { label: 'OALD — Oxford Advanced Learner\'s Dictionary', url: 'https://www.oxfordlearnersdictionaries.com', desc: 'B2+ · Definições em inglês com exemplos ricos em contexto' },
+    ]
+  },
+  tutor: {
+    icon: '📞', title: 'Tutor — Aulas de Conversação',
+    color: '#3E9C6D', pale: '#E8F5EE',
+    tip: 'Agende 1 sessão de 45–60 min por semana. Diga ao tutor seu nível (B1+) e peça que te corrija naturalmente durante a conversa.',
+    links: [
+      { label: 'iTalki — Tutores nativos', url: 'https://www.italki.com', desc: 'A partir de US$8/h · Professores e conversation partners · Melhor custo-benefício' },
+      { label: 'Preply — Tutores verificados', url: 'https://preply.com', desc: 'Tutores com avaliações detalhadas · Bom para professores mais estruturados' },
+      { label: 'Cambly — Conversação instantânea', url: 'https://www.cambly.com', desc: 'Nativos americanos on-demand · Sem agendamento · Ótimo para prática espontânea' },
+      { label: 'Tandem — Language Exchange', url: 'https://www.tandem.net', desc: 'Gratuito · Encontre nativos de inglês que querem aprender português' },
+      { label: 'HelloTalk — Chat com nativos', url: 'https://www.hellotalk.com', desc: 'Gratuito · Correção nativa em texto e áudio · Comunidade ativa' },
+    ]
+  },
+  series: {
+    icon: '🎬', title: 'Séries — Active Watching',
+    color: '#3B7EA1', pale: '#E7F1F7',
+    tip: 'Método: escolha uma cena de 2–3 min → com legenda EN → sem legenda → pause e repita → escreva 3 expressões novas.',
+    links: [
+      { label: 'Netflix — Friends (B1)', url: 'https://www.netflix.com/title/70153404', desc: 'B1 · Inglês coloquial americano · Ideal para shadowing de conversação' },
+      { label: 'Netflix — Suits (B2)', url: 'https://www.netflix.com/title/70195800', desc: 'B2 · Inglês executivo e jurídico · Excelente para argumentação' },
+      { label: 'Netflix — The Office (B1+)', url: 'https://www.netflix.com/title/70136120', desc: 'B1+ · Humor americano de escritório · Expressões idiomáticas e gírias' },
+      { label: 'Language Reactor — Extensão Chrome', url: 'https://www.languagereactor.com', desc: 'Ferramenta: legenda dupla EN+PT no Netflix · Cria flashcards das falas' },
+      { label: 'Yabla — Vídeos com exercícios', url: 'https://english.yabla.com', desc: 'B1–B2 · Vídeos autênticos com quizzes integrados de vocabulário' },
+    ]
+  },
+  filme: {
+    icon: '🎬', title: 'Filmes — Imersão do Sábado',
+    color: '#D64545', pale: '#FBEAEA',
+    tip: 'Assista com legenda em inglês (não em português). No segundo assistir, tente sem legenda nenhuma.',
+    links: [
+      { label: 'IMDb — Top English Films', url: 'https://www.imdb.com/chart/top', desc: 'Lista dos melhores filmes de todos os tempos — comece pelos que você já conhece' },
+      { label: 'Language Reactor — Netflix', url: 'https://www.languagereactor.com', desc: 'Legenda dupla EN+PT · Pause e veja tradução inline · Cria flashcards' },
+      { label: 'Letterboxd — Comunidade de filmes', url: 'https://letterboxd.com', desc: 'Leia reviews em inglês sobre os filmes que assistir — escrita autêntica' },
+      { label: 'A24 Films — Filmes indicados', url: 'https://a24films.com', desc: 'B2+ · Diálogos ricos e autênticos · Excelente vocabulário cotidiano' },
+      { label: 'Subtitles.org — Legendas em inglês', url: 'https://www.opensubtitles.org', desc: 'Baixe legendas em inglês para qualquer filme ou série' },
+    ]
+  },
+  writing: {
+    icon: '✍️', title: 'Writing — Essay & Produção Escrita',
+    color: '#8B6DB0', pale: '#F0EAF7',
+    tip: 'Escreva 150–250 palavras. Não use tradutor — use as palavras que você já conhece. Depois, peça ao Claude para corrigir.',
+    links: [
+      { label: 'Claude — Correção e feedback', url: 'https://claude.ai', desc: 'Prompt: "Correct this essay, rate it B1/B2/C1, and explain 3 key improvements"' },
+      { label: 'Write & Improve — Cambridge', url: 'https://writeandimprove.com', desc: 'Gratuito · IA da Cambridge avalia e corrige textos · Dá nota CEFR' },
+      { label: 'British Council — Writing skills', url: 'https://learnenglish.britishcouncil.org/skills/writing', desc: 'B1–C1 · Modelos de email, essay e relatório com exercícios' },
+      { label: '750 Words — Journaling diário', url: 'https://750words.com', desc: 'Escreva 750 palavras todo dia · Rastreamento de consistência · Privado' },
+      { label: 'Hemingway Editor — Clareza de escrita', url: 'https://hemingwayapp.com', desc: 'Analisa legibilidade · Destaca frases complexas e voz passiva excessiva' },
+    ]
+  },
+  passivo: {
+    icon: '🧘', title: 'Input Passivo — Domingo',
+    color: '#b9a884', pale: '#F3ECDA',
+    tip: 'No domingo, o objetivo é manter o contato com o idioma sem esforço. Música, podcast de fundo, série leve.',
+    links: [
+      { label: 'Spotify — English Learning Playlists', url: 'https://open.spotify.com/search/english%20learning%20podcast', desc: 'Podcasts de aprendizado para ouvir de fundo enquanto descansa' },
+      { label: 'Lofi English — YouTube', url: 'https://www.youtube.com/@EnglishwithLucy', desc: 'English with Lucy · Conteúdo leve e motivador para domingos' },
+      { label: 'Apple Podcasts / Spotify — All Ears English', url: 'https://www.allearsenglish.com', desc: 'Episódios curtos para ouvir passivamente em qualquer momento' },
+      { label: 'Brain.fm — Foco com música instrumental', url: 'https://www.brain.fm', desc: 'Música sem letra para estudar ou revisar Anki no domingo' },
+      { label: 'Anki Web — Revisão online', url: 'https://ankiweb.net', desc: 'Faça a revisão dos cards no browser · Sincroniza com o app mobile' },
+    ]
+  },
+};
+
+function emShowLinks(key) {
+  const d = EM_LINKS[key];
+  if (!d) return;
+  const panel = document.getElementById('em-res-panel');
+  const content = document.getElementById('em-res-content');
+  content.innerHTML = `
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+      <div style="width:40px;height:40px;border-radius:12px;background:${d.pale};display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0">${d.icon}</div>
+      <div>
+        <div style="font-family:'Caveat';font-weight:700;font-size:1.4rem;color:var(--ink)">${d.title}</div>
+        <div style="font-size:.8rem;color:${d.color};font-family:'Kalam';font-weight:700">💡 ${d.tip}</div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:7px">
+      ${d.links.map(l => `
+        <a href="${l.url}" target="_blank" rel="noopener" style="display:flex;align-items:flex-start;gap:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:background .15s,border-color .15s" onmouseover="this.style.background='${d.pale}';this.style.borderColor='${d.color}'" onmouseout="this.style.background='#fff';this.style.borderColor='var(--line)'">
+          <div style="flex:1">
+            <div style="font-family:'Kalam';font-weight:700;font-size:.9rem;color:${d.color}">${l.label} ↗</div>
+            <div style="font-size:.78rem;color:var(--ink-soft);margin-top:2px">${l.desc}</div>
+          </div>
+        </a>`).join('')}
+    </div>`;
+  panel.style.display = 'block';
+  panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
 
 /* ── ENGLISH MASTERY JS ── */
 function emTab(id, btn) {
