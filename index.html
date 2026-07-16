@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kit de Inglês B2 → C1</title>
+<title>Programa de Inglês — B1 → B2 · English Mastery</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@400;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@400;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#FBF7EC; --paper2:#F3ECDA; --ink:#2C3A54; --ink-soft:#5b667d;
@@ -157,6 +157,142 @@ body{
   details > p{display:block}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+/* ══════════════════════════════════════
+   ENGLISH MASTERY STYLES
+══════════════════════════════════════ */
+.em-nav-btn{font-family:'Kalam';font-weight:700;font-size:.9rem;padding:7px 16px;border-radius:30px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s,color .15s;white-space:nowrap}
+.em-nav-btn:hover{background:var(--paper);border-color:var(--ink-soft)}
+.em-nav-btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.em-section{display:none}.em-section.on{display:block}
+.em-stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 14px;text-align:center}
+.em-stat-n{font-family:'Caveat';font-weight:700;font-size:2.2rem;line-height:1;margin-bottom:4px}
+.em-stat-l{font-size:.82rem;color:var(--ink-soft);font-weight:600}
+.em-skill{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 18px;border-left:5px solid var(--c)}
+.em-skill-ico{font-size:1.3rem;margin-bottom:8px}
+.em-skill-name{font-family:'Kalam';font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:3px}
+.em-skill-title{font-family:'Caveat';font-size:1.35rem;font-weight:700;margin-bottom:10px}
+.em-skill-bar{height:5px;background:var(--line);border-radius:3px;margin-bottom:5px}
+.em-skill-fill{height:100%;border-radius:3px;background:var(--c)}
+.em-skill-lvl{display:flex;justify-content:space-between;font-size:.75rem;color:var(--ink-soft);font-weight:600}
+.em-skill-note{font-size:.84rem;color:var(--ink-soft);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);line-height:1.5}
+.em-media{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.em-media:hover{transform:translateY(-3px);box-shadow:0 10px 24px -12px rgba(44,58,84,.35)}
+.em-media-thumb{height:80px;display:flex;align-items:center;justify-content:center;font-size:28px;position:relative}
+.em-media-lv{position:absolute;top:7px;right:7px;font-family:'Kalam';font-weight:700;font-size:.65rem;color:#fff;padding:1px 7px;border-radius:20px}
+.em-media-body{padding:10px 12px}
+.em-media-type{font-family:'Kalam';font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+.em-media-name{font-family:'Caveat';font-weight:700;font-size:1.1rem;margin-bottom:2px}
+.em-media-desc{font-size:.8rem;color:var(--ink-soft);line-height:1.4}
+.em-tech{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;display:flex;gap:18px;align-items:flex-start;border-left:5px solid var(--c)}
+.em-tech-num{font-family:'Caveat';font-weight:700;font-size:2.5rem;opacity:.7;line-height:1;flex-shrink:0;min-width:36px}
+.em-tech-name{font-family:'Caveat';font-size:1.4rem;font-weight:700;margin-bottom:5px}
+.em-tech-desc{font-size:.9rem;color:var(--ink-soft);line-height:1.6;margin-bottom:8px}
+.em-tech-tags{display:flex;gap:5px;flex-wrap:wrap}
+.em-tech-tag{font-family:'Kalam';font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:20px;background:var(--paper2);color:var(--ink)}
+.em-card-wrap{perspective:1100px;cursor:pointer;user-select:none}
+.em-card-inner{position:relative;min-height:250px;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.4,0,.2,1)}
+.em-card-wrap.flipped .em-card-inner{transform:rotateY(180deg)}
+.em-card-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;padding:22px;display:flex;flex-direction:column}
+.em-cf-front{background:#fff;box-shadow:0 2px 0 #C8C2B5,0 4px 0 #B8B2A5,0 8px 20px rgba(44,58,84,.14);border:1px solid var(--line)}
+.em-cf-back{background:var(--ink);transform:rotateY(180deg);color:#fff}
+.em-card-corner{font-family:'Kalam';font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-soft);margin-bottom:auto}
+.em-cf-back .em-card-corner{color:rgba(255,255,255,.3)}
+.em-cloze-txt{font-family:'Caveat';font-size:1.3rem;line-height:1.4;margin-bottom:8px}
+.em-cloze-blank{display:inline-block;min-width:72px;background:#FBF2DF;border-bottom:2px solid #CF9126;border-radius:4px;padding:0 5px;color:transparent;font-weight:700}
+.em-card-hint{font-size:.82rem;color:var(--ink-soft);font-style:italic}
+.em-card-ctx{font-family:'Kalam';font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#CF9126;margin-top:auto}
+.em-back-word{font-family:'Caveat';font-size:2rem;font-weight:700;color:#CF9126;margin-bottom:2px}
+.em-back-ipa{font-family:'JetBrains Mono',monospace;font-size:.75rem;color:rgba(255,255,255,.35);margin-bottom:10px}
+.em-back-sent{font-size:.85rem;color:rgba(255,255,255,.72);font-style:italic;line-height:1.5;margin-bottom:8px}
+.em-back-tr{font-size:.8rem;color:rgba(255,255,255,.4);margin-bottom:10px}
+.em-back-var{font-size:.78rem;color:rgba(255,255,255,.3);line-height:1.5;margin-bottom:10px}
+.em-ratings{display:flex;gap:4px;margin-top:auto}
+.em-rtn{flex:1;padding:5px 2px;border-radius:7px;font-size:.72rem;font-weight:700;text-align:center;border:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.55)}
+.em-r-again{background:rgba(214,69,69,.35)}.em-r-hard{background:rgba(207,145,38,.25)}.em-r-good{background:rgba(62,156,109,.35)}.em-r-easy{background:rgba(59,126,161,.35)}
+.em-rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}
+.em-rule{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.em-verdict{font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:2px 9px;border-radius:20px;display:inline-block;margin-bottom:8px}
+.em-v-do{background:#E8F5EE;color:#3E9C6D}.em-v-dont{background:#FBEAEA;color:#D64545}
+.em-rule-title{font-family:'Caveat';font-size:1.15rem;font-weight:700;margin-bottom:6px}
+.em-rule-ex{font-family:'JetBrains Mono',monospace;font-size:.72rem;background:var(--paper2);border-radius:7px;padding:8px 10px;line-height:1.5;color:var(--ink-soft)}
+.em-rule-ex .hi{color:var(--ink);font-weight:600}
+.em-rule-why{font-size:.8rem;color:var(--ink-soft);margin-top:8px;line-height:1.5;border-top:1px dashed var(--line);padding-top:8px}
+.em-gen{background:var(--ink);border-radius:22px;padding:28px;margin-bottom:28px;color:#fff}
+.em-gen h3{font-family:'Caveat';font-size:1.7rem;font-weight:700;margin-bottom:4px}
+.em-gen-sub{font-size:.82rem;color:rgba(255,255,255,.38);margin-bottom:20px}
+.em-gen-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.em-gen-field label{display:block;font-family:'Kalam';font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#CF9126;margin-bottom:6px}
+.em-gen-field input,.em-gen-field textarea,.em-gen-field select{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:9px;padding:10px 13px;color:#fff;font-family:'Nunito',sans-serif;font-size:.9rem;outline:none;transition:border-color .15s}
+.em-gen-field input:focus,.em-gen-field textarea:focus{border-color:rgba(207,145,38,.5)}
+.em-gen-field textarea{resize:none;min-height:66px}
+.em-gen-field select option{background:#1a1a1a}
+.em-gen-prev-lbl{font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-top:20px;margin-bottom:10px}
+.em-gen-preview{background:#fff;border-radius:14px;padding:16px;color:var(--ink);box-shadow:0 2px 0 #888,0 4px 0 #777,0 8px 16px rgba(0,0,0,.28)}
+.em-gen-btn{margin-top:14px;padding:10px 22px;background:#CF9126;color:var(--ink);border:none;border-radius:10px;font-family:'Kalam';font-size:1rem;font-weight:700;cursor:pointer;transition:opacity .15s}
+.em-gen-btn:hover{opacity:.82}
+.em-gen-out{margin-top:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-radius:9px;padding:12px;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:rgba(255,255,255,.52);line-height:1.65;display:none}
+.em-gen-out.on{display:block}
+.em-cat-btn{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 8px;cursor:pointer;text-align:center;transition:transform .15s,box-shadow .15s;font-family:'Nunito',sans-serif}
+.em-cat-btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px -8px rgba(44,58,84,.4)}
+.em-cat-ico{font-size:1.5rem;margin-bottom:4px}
+.em-cat-nm{font-family:'Kalam';font-size:.72rem;font-weight:700;color:var(--ink-soft)}
+.em-lf{font-family:'Kalam';font-weight:700;font-size:.82rem;padding:4px 13px;border-radius:20px;border:2px solid var(--line);background:#fff;cursor:pointer;transition:all .14s}
+.em-lf.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.em-phrase{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;border-left:5px solid var(--c);transition:box-shadow .15s}
+.em-phrase:hover{box-shadow:0 8px 24px -12px rgba(44,58,84,.35)}
+.em-ph-row{padding:16px 18px 12px;display:flex;align-items:flex-start;gap:12px}
+.em-ph-badges{display:flex;gap:5px;margin-bottom:7px;flex-wrap:wrap}
+.em-ph-lv{font-family:'Kalam';font-weight:700;font-size:.68rem;padding:2px 8px;border-radius:20px;letter-spacing:.05em}
+.em-ph-tone{font-family:'Kalam';font-size:.68rem;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--paper2);color:var(--ink-soft)}
+.em-ph-en{font-family:'Caveat';font-size:1.25rem;font-weight:700;line-height:1.35;margin-bottom:4px}
+.em-ph-pt{font-size:.84rem;color:var(--ink-soft);font-style:italic;margin-bottom:8px}
+.em-ph-use{font-family:'Kalam';font-size:.72rem;font-weight:700;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.04em}
+.em-ph-toggle{margin-left:auto;flex-shrink:0;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:none;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:all .15s;color:var(--ink-soft)}
+.em-ph-toggle:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.em-ph-body{border-top:1px dashed var(--line);padding:14px 18px;background:var(--paper);display:none}
+.em-ph-body.on{display:block}
+.em-ph-detail{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:12px}
+.em-ph-detail label{font-family:'Kalam';font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:4px}
+.em-ph-detail p{font-size:.85rem;line-height:1.55}
+.em-ph-var{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-top:2px}
+.em-ph-var-lbl{font-family:'Kalam';font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#CF9126;margin-bottom:4px}
+.em-ph-var-txt{font-size:.84rem;font-style:italic;line-height:1.4}
+.em-anki-btn{display:inline-flex;align-items:center;gap:5px;margin-top:10px;padding:6px 13px;border-radius:8px;background:var(--ink);color:#fff;font-family:'Kalam';font-size:.82rem;font-weight:700;border:none;cursor:pointer;transition:opacity .15s}
+.em-anki-btn:hover{opacity:.8}
+.em-anki-out{margin-top:8px;background:var(--ink);color:rgba(255,255,255,.65);border-radius:9px;padding:11px 13px;font-family:'JetBrains Mono',monospace;font-size:.72rem;line-height:1.6;display:none}
+.em-anki-out.on{display:block}
+.em-track{position:relative;padding-left:34px;margin-bottom:28px}
+.em-track::before{content:'';position:absolute;left:13px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.em-milestone{position:relative;padding:16px 20px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.em-mdot{position:absolute;left:-28px;top:20px;width:14px;height:14px;border-radius:50%;border:3px solid #fff}
+.em-mdot.done{background:#3E9C6D;box-shadow:0 0 0 2px #3E9C6D}
+.em-mdot.now{background:#CF9126;box-shadow:0 0 0 2px #CF9126;animation:em-pulse 2s infinite}
+.em-mdot.later{background:var(--line);box-shadow:0 0 0 2px var(--line)}
+@keyframes em-pulse{0%,100%{box-shadow:0 0 0 2px #CF9126}50%{box-shadow:0 0 0 7px rgba(207,145,38,.18)}}
+.em-m-month{font-family:'Kalam';font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+.em-m-goal{font-family:'Caveat';font-size:1.25rem;font-weight:700;margin-bottom:2px}
+.em-m-desc{font-size:.84rem;color:var(--ink-soft);line-height:1.5}
+.em-info{border-radius:14px;padding:14px 18px;margin-bottom:14px;display:flex;gap:12px;align-items:flex-start}
+.em-info.tip{background:#E8F5EE;border-left:4px solid #3E9C6D}
+.em-info.warn{background:#FBF2DF;border-left:4px solid #CF9126}
+.em-info.focus{background:#E7F1F7;border-left:4px solid #3B7EA1}
+.em-info-ico{font-size:1.1rem;flex-shrink:0;margin-top:1px}
+.em-info-title{font-family:'Kalam';font-weight:700;font-size:.95rem;margin-bottom:2px}
+.em-info-text{font-size:.85rem;color:var(--ink-soft);line-height:1.55}
+.em-proto-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.em-proto-head{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+.em-proto-num{width:24px;height:24px;background:var(--ink);color:#fff;border-radius:50%;font-family:'Kalam';font-weight:700;font-size:.82rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.em-proto-title{font-family:'Kalam';font-weight:700;font-size:.95rem}
+.em-proto-body{font-size:.84rem;color:var(--ink-soft);line-height:1.65}
+@media(max-width:860px){
+  .em-rules{grid-template-columns:1fr 1fr}
+  .em-gen-grid{grid-template-columns:1fr}
+  .em-ph-detail{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .em-rules{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -164,9 +300,9 @@ body{
 
     <section class="cover">
       <span class="tape cover-tape" aria-hidden="true"></span>
-      <p class="eyebrow">Clube de Estudos · Inglês</p>
-      <h1>Kit de Gramática<br><span class="lv">B2 <span class="to">→</span> C1</span></h1>
-      <p class="lede">Quinze cards no estilo mapa mental para dominar as estruturas que separam o intermediário do avançado. Cada card traz conceito central, exemplos com tradução, o erro mais comum e um mini-exercício.</p>
+      <p class="eyebrow">Programa Completo · Inglês B1 → B2</p>
+      <h1>Programa de<br><span class="lv">Inglês</span> <span class="to">B1→B2</span></h1>
+      <p class="lede">Kit completo de estudo: 15 cards de gramática B2→C1 + English Mastery System com diagnóstico, rotina semanal, arsenal de imersão, técnicas avançadas, Anki profundo e biblioteca de frases por categoria.</p>
 
       <div class="legend">
         <span class="chip" style="--c:#3E9C6D">⭐ Regra</span>
@@ -185,6 +321,18 @@ body{
         <div class="toc-col">
           <h4><span class="level level-C1">C1</span> Avançar</h4>
           <a href="#card-10"><span class="n">10</span>Inversion for Emphasis</a><a href="#card-11"><span class="n">11</span>Cleft Sentences</a><a href="#card-12"><span class="n">12</span>Unreal Past</a><a href="#card-13"><span class="n">13</span>Discourse Markers & Linking</a><a href="#card-14"><span class="n">14</span>Advanced Modals in the Past</a><a href="#card-15"><span class="n">15</span>Collocations & Idioms</a>
+        </div>
+      </div>
+      <div style="margin-top:22px;padding-top:18px;border-top:1px dashed #e7ddc6">
+        <h4 style="font-family:'Kalam';margin:0 0 8px;color:var(--ink);display:flex;align-items:center;gap:8px"><span class="chip" style="--c:#E76F51;font-size:.7rem">⭐ NOVO</span> English Mastery System</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px">
+          <a href="#em-diagnostico" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">📊 Diagnóstico</a>
+          <a href="#em-rotina" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">📅 Rotina</a>
+          <a href="#em-imersao" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">🎬 Imersão</a>
+          <a href="#em-tecnicas" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">🧠 Técnicas</a>
+          <a href="#em-anki" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">🃏 Anki</a>
+          <a href="#em-frases" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">💬 Frases</a>
+          <a href="#em-metas" style="font-family:'Kalam';font-weight:700;font-size:.88rem;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:20px;border:1px solid #e7ddc6;background:#fff">🏁 Metas</a>
         </div>
       </div>
       <button class="print-btn no-print" onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button>
@@ -850,11 +998,466 @@ body{
         <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> make  ·  <b>2.</b> do  ·  <b>3.</b> make  ·  <b>4.</b> do</p></details>
       </div>
     </article>
-<p class="foot">✦ Bons estudos! Toque em "Ver respostas" para conferir cada exercício. ✦</p>
+
+<p class="foot">✦ Bons estudos com os cards de gramática! Role abaixo para o English Mastery System. ✦</p>
+
+<!-- ══════════════════════════════════════
+     ENGLISH MASTERY SYSTEM
+══════════════════════════════════════ -->
+<div style="margin-top:48px" id="em-top">
+
+  <!-- divider -->
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:28px">
+    <div style="flex:1;height:2px;background:var(--line)"></div>
+    <span style="font-family:'Caveat';font-weight:700;font-size:2rem;color:var(--ink);white-space:nowrap">✦ English Mastery System ✦</span>
+    <div style="flex:1;height:2px;background:var(--line)"></div>
+  </div>
+
+  <!-- EM HERO -->
+  <section class="cover" style="margin-bottom:24px">
+    <span class="tape" style="left:40px;right:auto;top:-13px;transform:rotate(-5deg);background:repeating-linear-gradient(45deg,rgba(231,111,81,.5) 0 7px,rgba(231,111,81,.28) 7px 14px);border-color:rgba(231,111,81,.4)" aria-hidden="true"></span>
+    <p class="eyebrow">English Mastery System · B1 → B2</p>
+    <h1 style="font-size:clamp(2.4rem,6vw,4rem)">Your Complete<br><span class="lv">English</span> <span class="to">Playbook</span></h1>
+    <p class="lede">Diagnóstico, rotina, imersão, técnicas, Anki profundo e biblioteca de frases — um sistema visual completo para acelerar sua transição B1 → B2.</p>
+    <div class="legend">
+      <span class="chip" style="--c:#E76F51">● B1+ Atual</span>
+      <span class="chip" style="--c:#3E9C6D">● B2 Meta 12 meses</span>
+      <span class="chip" style="--c:#CF9126">⏱ 90 min / dia</span>
+      <span class="chip" style="--c:#3B7EA1">🃏 Anki + Shadowing</span>
+    </div>
+    <div style="max-width:420px;background:var(--line);border-radius:4px;height:6px;margin-bottom:16px">
+      <div style="height:100%;width:55%;background:linear-gradient(90deg,#E76F51,#CF9126);border-radius:4px;position:relative">
+        <span style="position:absolute;right:0;top:10px;font-family:'Kalam';font-size:.72rem;color:#CF9126;white-space:nowrap;font-weight:700">B1 → 55% → B2</span>
+      </div>
+    </div>
+    <!-- EM Nav -->
+    <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:8px" id="em-nav">
+      <button class="em-nav-btn on" onclick="emTab('diagnostico',this)">📊 Diagnóstico</button>
+      <button class="em-nav-btn" onclick="emTab('rotina',this)">📅 Rotina</button>
+      <button class="em-nav-btn" onclick="emTab('imersao',this)">🎬 Imersão</button>
+      <button class="em-nav-btn" onclick="emTab('tecnicas',this)">🧠 Técnicas</button>
+      <button class="em-nav-btn" onclick="emTab('anki',this)">🃏 Anki</button>
+      <button class="em-nav-btn" onclick="emTab('frases',this)">💬 Frases</button>
+      <button class="em-nav-btn" onclick="emTab('metas',this)">🏁 Metas</button>
+    </div>
+  </section>
+
+  <!-- ══ DIAGNÓSTICO ══ -->
+  <div class="em-section on" id="em-diagnostico">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px">
+      <div class="em-stat"><div class="em-stat-n" style="color:#E76F51">B1+</div><div class="em-stat-l">Nível Atual</div></div>
+      <div class="em-stat"><div class="em-stat-n" style="color:#3E9C6D">~3.200</div><div class="em-stat-l">Palavras Reconhecidas</div></div>
+      <div class="em-stat"><div class="em-stat-n" style="color:#3B7EA1">12</div><div class="em-stat-l">Meses para B2</div></div>
+      <div class="em-stat"><div class="em-stat-n" style="color:#8B6DB0">540h</div><div class="em-stat-l">Horas até a Meta</div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px">
+      <div class="em-skill" style="--c:#3B7EA1"><div class="em-skill-ico">🎧</div><div class="em-skill-name">Listening</div><div class="em-skill-title">Compreensão Auditiva</div><div class="em-skill-bar"><div class="em-skill-fill" style="width:60%"></div></div><div class="em-skill-lvl"><span>A1</span><span style="color:#3B7EA1;font-weight:700">B1+ 60%</span><span>C2</span></div><div class="em-skill-note">Entende lentamente. Sotaques difíceis. <b>Foco: podcasts 0.9x → 1.2x.</b></div></div>
+      <div class="em-skill" style="--c:#3E9C6D"><div class="em-skill-ico">🎙️</div><div class="em-skill-name">Speaking</div><div class="em-skill-title">Produção Oral</div><div class="em-skill-bar"><div class="em-skill-fill" style="width:42%"></div></div><div class="em-skill-lvl"><span>A1</span><span style="color:#3E9C6D;font-weight:700">B1 42%</span><span>C2</span></div><div class="em-skill-note">Maior gap. Hesitações frequentes. <b>Shadowing diário — prioridade máxima.</b></div></div>
+      <div class="em-skill" style="--c:#CF9126"><div class="em-skill-ico">📖</div><div class="em-skill-name">Reading</div><div class="em-skill-title">Leitura</div><div class="em-skill-bar"><div class="em-skill-fill" style="width:68%"></div></div><div class="em-skill-lvl"><span>A1</span><span style="color:#CF9126;font-weight:700">B2 68%</span><span>C2</span></div><div class="em-skill-note">Ponto forte. Absorva vocabulário avançado. <b>20 min/dia sem traduzir.</b></div></div>
+      <div class="em-skill" style="--c:#8B6DB0"><div class="em-skill-ico">✍️</div><div class="em-skill-name">Writing</div><div class="em-skill-title">Escrita</div><div class="em-skill-bar"><div class="em-skill-fill" style="width:55%"></div></div><div class="em-skill-lvl"><span>A1</span><span style="color:#8B6DB0;font-weight:700">B1+ 55%</span><span>C2</span></div><div class="em-skill-note">Erros de tense e preposição. <b>Journaling diário em inglês.</b></div></div>
+      <div class="em-skill" style="--c:#D64545"><div class="em-skill-ico">🔤</div><div class="em-skill-name">Vocabulary</div><div class="em-skill-title">Vocabulário</div><div class="em-skill-bar"><div class="em-skill-fill" style="width:50%"></div></div><div class="em-skill-lvl"><span>A1</span><span style="color:#D64545;font-weight:700">B1 50%</span><span>C2</span></div><div class="em-skill-note">Gap de ~1.800 palavras para o B2. <b>10 palavras/dia com contexto.</b></div></div>
+      <div class="em-skill" style="--c:#2E9B9B"><div class="em-skill-ico">⚙️</div><div class="em-skill-name">Grammar</div><div class="em-skill-title">Gramática</div><div class="em-skill-bar"><div class="em-skill-fill" style="width:58%"></div></div><div class="em-skill-lvl"><span>A1</span><span style="color:#2E9B9B;font-weight:700">B1+ 58%</span><span>C2</span></div><div class="em-skill-note">Faltam conditionals, passive, reported speech. <b>Aprenda na prática.</b></div></div>
+    </div>
+    <div class="em-info tip"><div class="em-info-ico">💡</div><div><div class="em-info-title">A diferença entre B1 e B2 em uma frase</div><div class="em-info-text">No B1 você <em>sobrevive</em> em inglês. No B2 você <em>pensa</em> em inglês. A virada acontece quando você para de traduzir na cabeça — e isso vem de imersão, não de gramática.</div></div></div>
+    <div class="em-info focus"><div class="em-info-ico">🎯</div><div><div class="em-info-title">Missão nos próximos 3 meses</div><div class="em-info-text"><b>Speaking</b> e <b>Listening</b> são seus gaps críticos. Invista 60% do tempo neles. Leitura e escrita se desenvolvem naturalmente com o resto da rotina.</div></div></div>
+  </div>
+
+  <!-- ══ ROTINA ══ -->
+  <div class="em-section" id="em-rotina">
+    <div class="em-info focus" style="margin-bottom:18px"><div class="em-info-ico">📅</div><div><div class="em-info-title">90 minutos por dia — divididos com intenção</div><div class="em-info-text">Cada dia tem um foco dominante, mas mantém o equilíbrio das habilidades. Consistência bate intensidade — sempre.</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:20px">
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Mon</div>
+        <span class="chip" style="--c:#3B7EA1;font-size:.65rem;padding:2px 8px">Listening</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎧 Podcast 30min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Journal 15min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎬 Série 30min</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Tue</div>
+        <span class="chip" style="--c:#3E9C6D;font-size:.65rem;padding:2px 8px">Speaking</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">🗣️ Shadowing 30min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">🤖 AI Chat 30min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Journal 15min</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Wed</div>
+        <span class="chip" style="--c:#CF9126;font-size:.65rem;padding:2px 8px">Reading</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#CF9126;background:#FBF2DF">📖 Artigo 20min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#2E9B9B;background:#E4F4F4">⚙️ Grammar 20min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Summary 20min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎧 Podcast 15min</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Thu</div>
+        <span class="chip" style="--c:#3E9C6D;font-size:.65rem;padding:2px 8px">Speaking</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">🗣️ Shadowing 30min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3E9C6D;background:#E8F5EE">📞 Tutor 45min</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Fri</div>
+        <span class="chip" style="--c:#8B6DB0;font-size:.65rem;padding:2px 8px">Writing</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎧 Podcast 30min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki 15min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#8B6DB0;background:#F0EAF7">✍️ Essay 30min</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#2E9B9B;background:#E4F4F4">⚙️ Revisão 15min</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Sat</div>
+        <span class="chip" style="--c:#D64545;font-size:.65rem;padding:2px 8px">Imersão</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#3B7EA1;background:#E7F1F7">🎬 Filme 90min</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">90 min</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center">
+        <div style="font-family:'Kalam';font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px">Sun</div>
+        <span class="chip" style="--c:#b9a884;font-size:.65rem;padding:2px 8px">Review</span>
+        <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:var(--ink-soft);background:var(--paper2)">🧘 Passivo</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#D64545;background:#FBEAEA">🔤 Anki revisão</div>
+          <div style="font-size:.72rem;padding:3px 5px;border-radius:6px;font-weight:700;text-align:left;color:#CF9126;background:#FBF2DF">📖 Leitura leve</div>
+        </div>
+        <div style="margin-top:8px;font-family:'Kalam';font-weight:700;font-size:.82rem">~45 min</div>
+      </div>
+    </div>
+    <div class="em-info warn"><div class="em-info-ico">⚡</div><div><div class="em-info-title">O mínimo que nunca pode faltar</div><div class="em-info-text">Mesmo nos dias ruins: <b>15 min de Anki</b> + <b>10 min de áudio</b>. Consistência bate intensidade — sempre.</div></div></div>
+  </div>
+
+  <!-- ══ IMERSÃO ══ -->
+  <div class="em-section" id="em-imersao">
+    <div class="em-info focus" style="margin-bottom:18px"><div class="em-info-ico">🎬</div><div><div class="em-info-title">Cada mídia que você consome é uma aula</div><div class="em-info-text">Curadoria intencional — cada item está aqui por um motivo estratégico para o seu nível e perfil.</div></div></div>
+    <div style="font-family:'Kalam';font-weight:700;font-size:.9rem;color:var(--ink-soft);margin:0 0 10px;display:flex;align-items:center;gap:8px">🎙️ Podcasts<span style="flex:1;height:1px;background:var(--line);display:inline-block"></span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-bottom:18px">
+      <div class="em-media" style="--c:#3E9C6D"><div class="em-media-thumb" style="background:#E8F5EE">🎙️<span class="em-media-lv" style="background:#CF9126">B1</span></div><div class="em-media-body"><div class="em-media-type">Aprendizado</div><div class="em-media-name">All Ears English</div><div class="em-media-desc">Conversas naturais. 15–20 min/ep. Ideal para começar.</div></div></div>
+      <div class="em-media" style="--c:#3B7EA1"><div class="em-media-thumb" style="background:#E7F1F7">🌍<span class="em-media-lv" style="background:#CF9126">B1+</span></div><div class="em-media-body"><div class="em-media-type">BBC Learning</div><div class="em-media-name">6 Minute English</div><div class="em-media-desc">Vocabulário temático. 6 min diários. Consistência perfeita.</div></div></div>
+      <div class="em-media" style="--c:#3E9C6D"><div class="em-media-thumb" style="background:#E8F5EE">💼<span class="em-media-lv" style="background:#3E9C6D">B2</span></div><div class="em-media-body"><div class="em-media-type">Business · NPR</div><div class="em-media-name">How I Built This</div><div class="em-media-desc">Vocabulário executivo. Empreendedores reais.</div></div></div>
+      <div class="em-media" style="--c:#CF9126"><div class="em-media-thumb" style="background:#FBF2DF">🧠<span class="em-media-lv" style="background:#3E9C6D">B2</span></div><div class="em-media-body"><div class="em-media-type">Jornalismo · NYT</div><div class="em-media-name">The Daily</div><div class="em-media-desc">Inglês americano culto. Excelente vocabulário formal.</div></div></div>
+      <div class="em-media" style="--c:#8B6DB0"><div class="em-media-thumb" style="background:#F0EAF7">🤖<span class="em-media-lv" style="background:#8B6DB0">B2+</span></div><div class="em-media-body"><div class="em-media-type">IA & Tech</div><div class="em-media-name">Lex Fridman</div><div class="em-media-desc">Entrevistas longas. Vocabulário técnico avançado.</div></div></div>
+    </div>
+    <div style="font-family:'Kalam';font-weight:700;font-size:.9rem;color:var(--ink-soft);margin:0 0 10px;display:flex;align-items:center;gap:8px">🎬 Séries & Filmes<span style="flex:1;height:1px;background:var(--line);display:inline-block"></span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-bottom:18px">
+      <div class="em-media"><div class="em-media-thumb" style="background:#FBEAEA">😂<span class="em-media-lv" style="background:#CF9126">B1</span></div><div class="em-media-body"><div class="em-media-type">Comédia</div><div class="em-media-name">Friends / The Office</div><div class="em-media-desc">Fala coloquial, idioms. Sem legendas.</div></div></div>
+      <div class="em-media"><div class="em-media-thumb" style="background:#E7F1F7">🏢<span class="em-media-lv" style="background:#3E9C6D">B2</span></div><div class="em-media-body"><div class="em-media-type">Drama Corporativo</div><div class="em-media-name">Suits / Succession</div><div class="em-media-desc">Inglês executivo e argumentação sofisticada.</div></div></div>
+      <div class="em-media"><div class="em-media-thumb" style="background:#E8F5EE">🌐<span class="em-media-lv" style="background:#3E9C6D">B2</span></div><div class="em-media-body"><div class="em-media-type">Ficção Científica</div><div class="em-media-name">Black Mirror</div><div class="em-media-desc">EN britânico & americano. Tech e ética.</div></div></div>
+      <div class="em-media"><div class="em-media-thumb" style="background:#FBF2DF">🏦<span class="em-media-lv" style="background:#8B6DB0">B2+</span></div><div class="em-media-body"><div class="em-media-type">Documentário</div><div class="em-media-name">Inside Bill's Brain</div><div class="em-media-desc">Inglês técnico de líderes globais.</div></div></div>
+    </div>
+    <div style="font-family:'Kalam';font-weight:700;font-size:.9rem;color:var(--ink-soft);margin:0 0 10px;display:flex;align-items:center;gap:8px">📚 Leitura<span style="flex:1;height:1px;background:var(--line);display:inline-block"></span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px">
+      <div class="em-media"><div class="em-media-thumb" style="background:#E7F1F7">📰<span class="em-media-lv" style="background:#3E9C6D">B2</span></div><div class="em-media-body"><div class="em-media-type">Newsletter Diária</div><div class="em-media-name">Morning Brew</div><div class="em-media-desc">Negócios e tech em linguagem jovem. 5 min/dia.</div></div></div>
+      <div class="em-media"><div class="em-media-thumb" style="background:#FBF2DF">📖<span class="em-media-lv" style="background:#3E9C6D">B2</span></div><div class="em-media-body"><div class="em-media-type">Livro</div><div class="em-media-name">Atomic Habits</div><div class="em-media-desc">Inglês claro. Conteúdo conhecido — foque no idioma.</div></div></div>
+      <div class="em-media"><div class="em-media-thumb" style="background:#E8F5EE">💻<span class="em-media-lv" style="background:#8B6DB0">B2+</span></div><div class="em-media-body"><div class="em-media-type">Premium</div><div class="em-media-name">Harvard Business Review</div><div class="em-media-desc">Vocabulário executivo. 1 artigo/semana com notas.</div></div></div>
+    </div>
+  </div>
+
+  <!-- ══ TÉCNICAS ══ -->
+  <div class="em-section" id="em-tecnicas">
+    <div class="em-info focus" style="margin-bottom:18px"><div class="em-info-ico">🧠</div><div><div class="em-info-title">Estudar certo, não mais</div><div class="em-info-text">Cada técnica tem base em ciência cognitiva. Escolha suas 3 favoritas e domine-as antes de adicionar mais.</div></div></div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:22px">
+      <div class="em-tech" style="--c:#E76F51"><div class="em-tech-num" style="color:#E76F51">01</div><div><div class="em-tech-name">🎙️ Shadowing — A técnica do ator</div><div class="em-tech-desc">Ouça um falante nativo e repita <em>exatamente</em> — entonação, ritmo, velocidade. Não se preocupe com o sentido. Use um trecho de 30s, repita 10 vezes. O exercício mais poderoso para acabar com a hesitação.</div><div class="em-tech-tags"><span class="em-tech-tag">Speaking</span><span class="em-tech-tag">Pronunciation</span><span class="em-tech-tag">Daily 30min</span></div></div></div>
+      <div class="em-tech" style="--c:#CF9126"><div class="em-tech-num" style="color:#CF9126">02</div><div><div class="em-tech-name">🃏 Anki — Repetição Espaçada</div><div class="em-tech-desc">O Anki mostra as palavras que você está prestes a esquecer, no momento certo. Nunca crie cards de palavras isoladas — sempre frase completa com contexto. 10 novas/dia, revisão das antigas.</div><div class="em-tech-tags"><span class="em-tech-tag">Vocabulary</span><span class="em-tech-tag">Memory</span><span class="em-tech-tag">Daily 15min</span></div></div></div>
+      <div class="em-tech" style="--c:#8B6DB0"><div class="em-tech-num" style="color:#8B6DB0">03</div><div><div class="em-tech-name">✍️ Journaling em Inglês</div><div class="em-tech-desc">10 linhas por dia sobre qualquer coisa. Não use o tradutor — use as palavras que você já tem. Depois, cole no Claude e peça: <em>"Correct my English and explain each mistake."</em> Fecha o loop de feedback diário.</div><div class="em-tech-tags"><span class="em-tech-tag">Writing</span><span class="em-tech-tag">Grammar</span><span class="em-tech-tag">Daily 15min</span></div></div></div>
+      <div class="em-tech" style="--c:#3E9C6D"><div class="em-tech-num" style="color:#3E9C6D">04</div><div><div class="em-tech-name">🤖 AI Conversation Partner</div><div class="em-tech-desc">Use o Claude como parceiro de conversação sem julgamento. Prompt: <em>"You are a native English speaker. Have a casual conversation with me about [topic]. If I make a grammatical mistake, gently correct me."</em> Simule reuniões, pitches, entrevistas reais.</div><div class="em-tech-tags"><span class="em-tech-tag">Speaking</span><span class="em-tech-tag">Confidence</span><span class="em-tech-tag">3×/semana 30min</span></div></div></div>
+      <div class="em-tech" style="--c:#3B7EA1"><div class="em-tech-num" style="color:#3B7EA1">05</div><div><div class="em-tech-name">📺 Active Watching</div><div class="em-tech-desc">Não assista passivamente. Escolha uma cena de 2–3 min: assista com legenda em inglês → sem legenda → pause e repita as falas → escreva as expressões novas. Uma cena bem trabalhada vale mais que 2 episódios passivos.</div><div class="em-tech-tags"><span class="em-tech-tag">Listening</span><span class="em-tech-tag">Idioms</span><span class="em-tech-tag">2×/semana 45min</span></div></div></div>
+      <div class="em-tech" style="--c:#2E9B9B"><div class="em-tech-num" style="color:#2E9B9B">06</div><div><div class="em-tech-name">🔊 Input Compreensível — Krashen</div><div class="em-tech-desc">Consuma conteúdo ligeiramente acima do seu nível. Para você agora: podcasts em 0.9x com transcrição. Leia a transcrição primeiro, depois ouça. Compreensão de 80% ativa a aquisição natural.</div><div class="em-tech-tags"><span class="em-tech-tag">Listening</span><span class="em-tech-tag">Acquisition</span><span class="em-tech-tag">Daily passivo</span></div></div></div>
+      <div class="em-tech" style="--c:#D64545"><div class="em-tech-num" style="color:#D64545">07</div><div><div class="em-tech-name">🗺️ Mind Mapping Bilíngue</div><div class="em-tech-desc">Aprenda vocabulário em clusters temáticos. Exemplo: centro = "meeting" → agenda, minutes, adjourn, stakeholder, follow up, action item, bottleneck. 1 cluster/semana, use no journal. O cérebro armazena por redes de significado.</div><div class="em-tech-tags"><span class="em-tech-tag">Vocabulary</span><span class="em-tech-tag">Memory</span><span class="em-tech-tag">Semanal 20min</span></div></div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div class="em-proto-card"><div class="em-proto-head"><div class="em-proto-num">1</div><div class="em-proto-title">Protocolo de Podcast (30 min)</div></div><div class="em-proto-body"><b>0–5 min:</b> Leia título e descrição. O que você espera ouvir?<br><br><b>5–20 min:</b> Ouça em velocidade normal. Só escute. Não pause.<br><br><b>20–25 min:</b> Ouça o trecho mais difícil. Pause nas frases novas.<br><br><b>25–30 min:</b> Escreva 3 expressões novas no Anki.</div></div>
+      <div class="em-proto-card"><div class="em-proto-head"><div class="em-proto-num">2</div><div class="em-proto-title">Protocolo de Shadowing (30 min)</div></div><div class="em-proto-body"><b>Fase 1 (5 min):</b> Ouça o trecho de 30s. Só absorva.<br><br><b>Fase 2 (10 min):</b> Repita em voz alta junto com o áudio.<br><br><b>Fase 3 (10 min):</b> Tente sem o áudio. Grave-se.<br><br><b>Fase 4 (5 min):</b> Compare com o original. Identifique as diferenças.</div></div>
+    </div>
+  </div>
+
+  <!-- ══ ANKI ══ -->
+  <div class="em-section" id="em-anki">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:32px;align-items:start">
+      <div>
+        <h3 style="font-family:'Caveat';font-size:1.8rem;font-weight:700;margin-bottom:10px">Por que o Anki muda tudo</h3>
+        <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.65;margin-bottom:10px">Seu cérebro esquece de forma <b>previsível</b>. A Curva do Esquecimento de Ebbinghaus mostra que você perde ~60% do que aprendeu em 24 horas — a menos que revise no momento certo.</p>
+        <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.65;margin-bottom:10px">O Anki calcula isso por você. Cada card tem um intervalo que cresce conforme você acerta: 1 dia → 3 → 7 → 14 → 30 → 90. Uma palavra revisada 6 vezes se torna <b>memória permanente</b>.</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">Dia 1</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">→ 3</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">→ 7</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">→ 14</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">→ 30</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">→ 90</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:3px 9px;border-radius:20px;background:#FBF2DF;color:#CF9126;border:1px solid rgba(207,145,38,.22)">→ ∞</span>
+        </div>
+      </div>
+      <!-- Interactive flashcard -->
+      <div>
+        <p style="font-family:'Kalam';font-size:.82rem;color:var(--ink-soft);margin-bottom:8px">👆 Clique para virar — tente responder antes!</p>
+        <div class="em-card-wrap" id="emCard" onclick="emFlip()">
+          <div class="em-card-inner">
+            <div class="em-card-face em-cf-front">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:auto">
+                <div class="em-card-corner">Frente do Card</div>
+                <span style="font-family:'Kalam';font-size:.65rem;background:var(--paper2);padding:2px 7px;border-radius:20px;color:var(--ink-soft);font-weight:700">CLOZE</span>
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column;justify-content:center;margin-top:12px">
+                <div style="font-family:'Kalam';font-size:.72rem;font-weight:700;color:#CF9126;margin-bottom:8px">🏢 Executivo · Reunião</div>
+                <div class="em-cloze-txt">"I'd like to <span class="em-cloze-blank">___________</span> on the timeline — Q3 seems too aggressive."</div>
+                <div class="em-card-hint">💡 Significa "discordar gentilmente" ou "questionar"</div>
+              </div>
+              <div class="em-card-ctx">⏱ Deck: Business English</div>
+            </div>
+            <div class="em-card-face em-cf-back">
+              <div class="em-card-corner">Verso · Resposta</div>
+              <div style="flex:1;display:flex;flex-direction:column;justify-content:center;margin-top:10px">
+                <div class="em-back-word">push back</div>
+                <div class="em-back-ipa">/pʊʃ bæk/ · phrasal verb</div>
+                <div class="em-back-sent">"I'd like to <b style="color:#CF9126">push back</b> on the timeline — Q3 seems too aggressive."</div>
+                <div class="em-back-tr">→ Quero questionar o prazo — o Q3 parece agressivo demais.</div>
+                <div class="em-back-var">📌 "I have to push back on that." · "Let me push back a little."</div>
+              </div>
+              <div class="em-ratings">
+                <div class="em-rtn em-r-again">❌ Again<br><span style="font-size:.6rem;opacity:.55">&lt;1min</span></div>
+                <div class="em-rtn em-r-hard">😓 Hard<br><span style="font-size:.6rem;opacity:.55">6min</span></div>
+                <div class="em-rtn em-r-good">✓ Good<br><span style="font-size:.6rem;opacity:.55">1 dia</span></div>
+                <div class="em-rtn em-r-easy">⚡ Easy<br><span style="font-size:.6rem;opacity:.55">4 dias</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rules -->
+    <h3 style="font-family:'Caveat';font-size:1.5rem;font-weight:700;margin-bottom:14px">As Leis do Flashcard</h3>
+    <div class="em-rules">
+      <div class="em-rule"><span class="em-verdict em-v-do">✓ Faça</span><div class="em-rule-title">Uma informação por card</div><div class="em-rule-ex"><span class="hi">Frente:</span> "We need to ___ this deal."<br><span class="hi">Verso:</span> close / seal / finalize</div><div class="em-rule-why">Seu cérebro só recupera uma informação de cada vez. Cards múltiplos criam confusão.</div></div>
+      <div class="em-rule"><span class="em-verdict em-v-dont">✗ Evite</span><div class="em-rule-title">Palavra → Tradução isolada</div><div class="em-rule-ex"><span class="hi">Frente:</span> "nevertheless"<br><span class="hi">Verso:</span> "no entanto"</div><div class="em-rule-why">Você aprende a definição, não o uso. Em 3 meses reconhece mas não usa. Sempre contexto.</div></div>
+      <div class="em-rule"><span class="em-verdict em-v-do">✓ Faça</span><div class="em-rule-title">Cards de conteúdo real</div><div class="em-rule-ex"><span class="hi">Origem:</span> frase do podcast ou livro que consumiu hoje</div><div class="em-rule-why">Palavras do mundo real têm contexto emocional — âncora de memória muito mais forte.</div></div>
+      <div class="em-rule"><span class="em-verdict em-v-dont">✗ Evite</span><div class="em-rule-title">Cards em excesso</div><div class="em-rule-ex"><span class="hi">Ruim:</span> 50/dia de lista<br><span class="hi">Bom:</span> 10/dia do que consumiu</div><div class="em-rule-why">Com 50/dia, em 2 semanas você terá 700+ revisões pendentes e vai abandonar o deck.</div></div>
+      <div class="em-rule"><span class="em-verdict em-v-do">✓ Faça</span><div class="em-rule-title">Adicione imagem ou áudio</div><div class="em-rule-ex"><span class="hi">Imagem:</span> foto de uma boardroom<br><span class="hi">Áudio:</span> Forvo.com</div><div class="em-rule-why">Memória multimodal: imagem + som reforçam a memória semântica. ~40% mais retenção.</div></div>
+      <div class="em-rule"><span class="em-verdict em-v-dont">✗ Evite</span><div class="em-rule-title">Suspender cards difíceis</div><div class="em-rule-ex"><span class="hi">Errado:</span> suspender card difícil<br><span class="hi">Certo:</span> melhorar o card</div><div class="em-rule-why">Se é sempre difícil, o problema é o card — não você. Reescreva com contexto mais rico.</div></div>
+    </div>
+
+    <!-- Generator -->
+    <div class="em-gen">
+      <h3>⚡ Gerador de Flashcard</h3>
+      <div class="em-gen-sub">Preencha e gere o card formatado para importar no Anki.</div>
+      <div class="em-gen-grid">
+        <div class="em-gen-field"><label>Frase completa em inglês</label><textarea id="eg-sent" placeholder="Ex: We need to circle back on this before the meeting ends." oninput="emPrev()"></textarea></div>
+        <div class="em-gen-field"><label>Palavra / expressão a ocultar</label><input id="eg-word" type="text" placeholder="Ex: circle back" oninput="emPrev()"></div>
+        <div class="em-gen-field"><label>Dica (não entregue a resposta)</label><input id="eg-hint" type="text" placeholder="Ex: significa 'retornar ao assunto'" oninput="emPrev()"></div>
+        <div class="em-gen-field"><label>Tradução da frase</label><input id="eg-tr" type="text" placeholder="Ex: Precisamos voltar a isso antes da reunião terminar." oninput="emPrev()"></div>
+        <div class="em-gen-field"><label>Categoria</label>
+          <select id="eg-ctx" onchange="emPrev()">
+            <option>🏢 Executivo · Reunião</option><option>📅 Rotina Diária</option>
+            <option>🌍 Eventos · Palestras</option><option>🎬 Séries · Filmes</option>
+            <option>⚽ Esportes</option><option>📰 Jornalismo</option>
+            <option>🎯 Hobbies</option><option>✝️ Evangelho</option>
+            <option>🤖 Tech & IA</option><option>❤️ Social & Emocional</option>
+          </select>
+        </div>
+        <div class="em-gen-field"><label>Variações (separadas por ·)</label><input id="eg-vars" type="text" placeholder="Ex: Let's circle back. · We'll circle back to this."></div>
+      </div>
+      <div class="em-gen-prev-lbl">Pré-visualização (Frente)</div>
+      <div class="em-gen-preview">
+        <div class="em-prev-ctx" id="epv-ctx">🏢 Executivo · Reunião</div>
+        <div class="em-prev-text" id="epv-text">Sua frase aparecerá aqui com a <span style="background:#FBF2DF;border-bottom:2px solid #CF9126;border-radius:3px;padding:0 4px;font-weight:700">palavra oculta</span>.</div>
+        <div class="em-prev-hint" id="epv-hint" style="font-size:.8rem;color:var(--ink-soft);font-style:italic">💡 Dica aparecerá aqui</div>
+      </div>
+      <button class="em-gen-btn" onclick="emGenCard()">⚡ Gerar Card Formatado</button>
+      <div class="em-gen-out" id="em-gen-out"></div>
+    </div>
+  </div>
+
+  <!-- ══ FRASES ══ -->
+  <div class="em-section" id="em-frases">
+    <div class="em-info focus" style="margin-bottom:18px"><div class="em-info-ico">💬</div><div><div class="em-info-title">10 universos, um inglês vivo</div><div class="em-info-text">Frases curadas por contexto, nível, tom e variações. Cada frase tem botão para gerar o card Anki.</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:22px" id="em-cat-grid"></div>
+    <div id="em-ph-display" style="display:none">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:2px dashed var(--line)">
+        <div id="em-ph-icon" style="width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0"></div>
+        <div><div id="em-ph-title" style="font-family:'Caveat';font-size:1.7rem;font-weight:700;margin-bottom:2px"></div><div id="em-ph-sub" style="font-size:.84rem;color:var(--ink-soft)"></div></div>
+      </div>
+      <div style="display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap">
+        <button class="em-lf on" onclick="emLv('all',this)">Todos</button>
+        <button class="em-lf" onclick="emLv('B1+',this)">B1+</button>
+        <button class="em-lf" onclick="emLv('B2',this)">B2</button>
+        <button class="em-lf" onclick="emLv('C1',this)">C1</button>
+      </div>
+      <div id="em-phrase-list" style="display:flex;flex-direction:column;gap:10px"></div>
+    </div>
+  </div>
+
+  <!-- ══ METAS ══ -->
+  <div class="em-section" id="em-metas">
+    <div class="em-info tip" style="margin-bottom:18px"><div class="em-info-ico">🏁</div><div><div class="em-info-title">12 meses, marcos claros</div><div class="em-info-text">Cada mês é uma vitória mensurável — não uma opinião sobre seu progresso.</div></div></div>
+    <div class="em-track">
+      <div class="em-milestone"><div class="em-mdot done"></div><div class="em-m-month">✅ Ponto de partida</div><div class="em-m-goal">B1 consolidado — você está aqui</div><div class="em-m-desc">Comunicação básica funcional. Leitura OK. Speaking e Listening com gaps. ~3.200 palavras.</div></div>
+      <div class="em-milestone"><div class="em-mdot now"></div><div class="em-m-month">🎯 Mês 1–2 — Fundação</div><div class="em-m-goal">Rotina diária inquebrável</div><div class="em-m-desc">Anki com 300+ cards. Shadowing diário 30 min. Journal toda semana. 2 podcasts fixos escolhidos.</div></div>
+      <div class="em-milestone"><div class="em-mdot later"></div><div class="em-m-month">Mês 3–4 — Listening Breakthrough</div><div class="em-m-goal">Entender 80% de podcasts nativos</div><div class="em-m-desc">Sem transcrição. Velocidade 1.0x sem dificuldade. Primeiro episódio de série sem legenda compreendido.</div></div>
+      <div class="em-milestone"><div class="em-mdot later"></div><div class="em-m-month">Mês 5–6 — Speaking Leap</div><div class="em-m-goal">Conversar 10 min sem pausas longas</div><div class="em-m-desc">Sessões semanais com tutor. Gravar vídeo de 2 min sem script. Apresentar algo no trabalho em inglês.</div></div>
+      <div class="em-milestone"><div class="em-mdot later"></div><div class="em-m-month">Mês 7–8 — Vocabulário B2</div><div class="em-m-goal">5.000 palavras reconhecidas</div><div class="em-m-desc">Ler HBR sem dicionário. 20+ expressões idiomáticas naturais. Writing com menos de 2 erros/parágrafo.</div></div>
+      <div class="em-milestone"><div class="em-mdot later"></div><div class="em-m-month">Mês 9–10 — Fluência Emergente</div><div class="em-m-goal">Pensar em inglês sem traduzir</div><div class="em-m-desc">Sonhos em inglês (sim, acontece). Reações emocionais em inglês. Humor entendido sem esforço.</div></div>
+      <div class="em-milestone"><div class="em-mdot later"></div><div class="em-m-month">Mês 11–12 — B2 Certificado</div><div class="em-m-goal">Cambridge B2 First ou IELTS 6.5+</div><div class="em-m-desc">Simulados mensais. Apresentação de 15 min sem notas. Missão cumprida.</div></div>
+    </div>
+    <div class="em-info tip"><div class="em-info-ico">🙏</div><div><div class="em-info-title">Uma reflexão para o caminho</div><div class="em-info-text">"The man who moves a mountain begins by carrying away small stones." — Confúcio. O inglês fluente não vem de uma virada, mas de mil dias de pequenas escolhas. A consistência é a sua maior habilidade.</div></div></div>
+  </div>
+
+</div><!-- /em-top -->
+
 </div>
 <script>
 // No print, abre todas as respostas automaticamente
 window.addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+
+/* ── ENGLISH MASTERY JS ── */
+function emTab(id, btn) {
+  document.querySelectorAll('.em-section').forEach(s => s.classList.remove('on'));
+  document.querySelectorAll('.em-nav-btn').forEach(b => b.classList.remove('on'));
+  document.getElementById('em-' + id).classList.add('on');
+  btn.classList.add('on');
+  document.getElementById('em-top').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function emFlip() { document.getElementById('emCard').classList.toggle('flipped'); }
+function emPrev() {
+  const s=document.getElementById('eg-sent').value,w=document.getElementById('eg-word').value,h=document.getElementById('eg-hint').value,c=document.getElementById('eg-ctx').value;
+  document.getElementById('epv-ctx').textContent=c;
+  document.getElementById('epv-hint').textContent=h?'💡 '+h:'💡 Dica aparecerá aqui';
+  if(s&&w&&s.includes(w)){document.getElementById('epv-text').innerHTML=s.replace(w,'<span style="background:#FBF2DF;border-bottom:2px solid #CF9126;border-radius:3px;padding:0 16px;color:transparent;font-weight:700">_</span>');}
+  else if(s){document.getElementById('epv-text').innerHTML=s+(w?` <span style="background:#FBF2DF;border-bottom:2px solid #CF9126;border-radius:3px;padding:0 6px;font-weight:700">[${w}]</span>`:'');}
+  else{document.getElementById('epv-text').innerHTML='Sua frase com a <span style="background:#FBF2DF;border-bottom:2px solid #CF9126;border-radius:3px;padding:0 4px;font-weight:700">palavra oculta</span>.';}
+}
+function emGenCard() {
+  const s=document.getElementById('eg-sent').value,w=document.getElementById('eg-word').value,h=document.getElementById('eg-hint').value,t=document.getElementById('eg-tr').value,c=document.getElementById('eg-ctx').value,v=document.getElementById('eg-vars').value;
+  if(!s||!w){alert('Preencha a frase e a palavra.');return;}
+  const cl=s.replace(w,`{{c1::${w}}}`);
+  const o=document.getElementById('em-gen-out');
+  o.innerHTML=`<span style="color:#CF9126;font-weight:700">// FRENTE (Cloze)</span>\n${cl}\n\n<span style="color:#CF9126;font-weight:700">// CAMPOS EXTRAS</span>\nContexto: ${c}\nDica: ${h}\nTradução: ${t}${v?'\nVariações: '+v:''}\n\n<span style="color:rgba(255,255,255,.3)">// Anki → Adicionar → Tipo: Cloze → campo Texto</span>`;
+  o.classList.add('on');
+}
+const EM_CATS = [
+  {id:'daily',icon:'☀️',name:'Rotina Diária',color:'#CF9126',pale:'#FBF2DF',sub:'Inglês para o dia a dia — manhã, trabalho, casa, conversas informais.',phrases:[
+    {en:"I'm running a bit behind today — can we push the call by 15 minutes?",pt:"Estou um pouco atrasado — podemos adiar a ligação 15 minutos?",level:'B1+',tone:'Informal',use:'WhatsApp / Slack com colegas',ctx:'"Running behind" = estar atrasado. Profissional sem ser formal demais.',vars:'"I\'m swamped right now." · "Something came up — I need to reschedule."'},
+    {en:"I've been meaning to get to that, but I keep putting it off.",pt:"Tenho intenção de fazer isso, mas fico procrastinando.",level:'B2',tone:'Informal',use:'Conversa casual',ctx:'"Mean to" (ter intenção) + "put off" (adiar). Phrasal verbs essenciais em contexto.',vars:'"I keep dragging my feet on this." · "I\'ve been sitting on that idea."'},
+    {en:"It slipped my mind completely. Let me get right on it.",pt:"Saiu da minha cabeça. Vou resolver agora mesmo.",level:'B2',tone:'Informal',use:'Quando você esqueceu algo',ctx:'"Slip my mind" = mais natural que "I forgot". "Get right on it" = agir imediatamente.',vars:'"It totally escaped me." · "I completely blanked on that."'},
+    {en:"I'm swamped this week, but I'll carve out some time for it.",pt:"Estou atolado esta semana, mas vou abrir um tempo.",level:'B2',tone:'Semi-formal',use:'E-mail / reunião rápida',ctx:'"Swamped" = sobrecarregado. "Carve out time" = mais executivo que "find time".',vars:'"I\'m slammed this week." · "I\'ll block some time in my calendar."'},
+  ]},
+  {id:'exec',icon:'💼',name:'Executivo',color:'#3B7EA1',pale:'#E7F1F7',sub:'Reuniões, negociações, apresentações e influência estratégica.',phrases:[
+    {en:"Let me make sure I'm capturing this correctly — the key ask is X, and the blocker is Y?",pt:"Deixa eu confirmar — a principal necessidade é X, e o impedimento é Y?",level:'B2',tone:'Formal',use:'Reuniões de alinhamento',ctx:'"Capture" = registrar/entender. "Key ask" = pedido principal. "Blocker" = impedimento. Vocabulário de produto e executivos.',vars:'"So if I\'m hearing you right..." · "Let me play that back..."'},
+    {en:"I want to flag a risk here before we go further.",pt:"Quero sinalizar um risco antes de continuarmos.",level:'B2',tone:'Formal',use:'Reuniões estratégicas',ctx:'"Flag" como verbo = sinalizar, chamar atenção. Altamente usado em inglês corporativo.',vars:'"I want to raise a concern." · "There\'s something worth calling out."'},
+    {en:"I think we're aligned on the what — let's make sure we're aligned on the how.",pt:"Estamos alinhados no 'o quê' — precisamos alinhar o 'como'.",level:'C1',tone:'Formal',use:'Apresentações / workshops',ctx:'Estrutura retórica sofisticada. Separa problema de solução elegantemente.',vars:'"We agree on the destination — now the route."'},
+    {en:"That's fair, and I'd also add that there's another angle worth considering.",pt:"É justo, e eu acrescentaria que há outro ângulo que vale considerar.",level:'B2',tone:'Formal',use:'Complementar sem confrontar',ctx:'Técnica "yes, and" executivo. Valida antes de adicionar — reduz defensividade.',vars:'"That\'s a good point, and building on that..." · "I\'d complement that with..."'},
+    {en:"Let's table this for now and come back with more data.",pt:"Vamos deixar isso de lado e retomar com mais dados.",level:'B2',tone:'Formal',use:'⚠️ "table" = adiar (US) / colocar em pauta (UK)',ctx:'No inglês americano "table" = adiar. No britânico = colocar em pauta. Cuidado!',vars:'"Let\'s park this." · "Let\'s put a pin in that."'},
+  ]},
+  {id:'events',icon:'🌍',name:'Eventos',color:'#3E9C6D',pale:'#E8F5EE',sub:'Web Summit, conferências, painéis, networking — o inglês do palco e da plateia.',phrases:[
+    {en:"It's great to be here. I'll try to leave plenty of time for questions at the end.",pt:"É ótimo estar aqui. Vou deixar bastante tempo para perguntas.",level:'B1+',tone:'Formal/Warm',use:'Abertura de palestra',ctx:'Abre com calor humano e sinaliza que você valoriza a audiência.',vars:'"Thanks for having me." · "What an honor to be speaking here."'},
+    {en:"That's a really sharp question. Let me think out loud for a moment.",pt:"Essa é uma pergunta perspicaz. Deixa eu pensar em voz alta.",level:'B2',tone:'Formal',use:'Q&A após palestra',ctx:'"Think out loud" = raciocinar em voz alta. Ganha tempo elegantemente.',vars:'"That\'s the crux of it." · "Great challenge — here\'s how I\'d frame it."'},
+    {en:"I don't want to get too in the weeds here, but the short answer is...",pt:"Não quero entrar em detalhes, mas a resposta curta é...",level:'B2',tone:'Informal/Formal',use:'Responder sem prolongar demais',ctx:'"In the weeds" = perdido em detalhes técnicos. Sinaliza que você vai resumir.',vars:'"Without going down a rabbit hole..." · "To spare the technical details..."'},
+    {en:"I'd love to continue this conversation — are you around after the session?",pt:"Adoraria continuar essa conversa — você vai estar por aqui depois?",level:'B1+',tone:'Warm',use:'Networking pós-palestra',ctx:'Natural, direto. Perfeito para o corredor depois de um painel.',vars:'"Let\'s grab a coffee." · "Can I follow up on LinkedIn?"'},
+  ]},
+  {id:'sports',icon:'⚽',name:'Esportes',color:'#D64545',pale:'#FBEAEA',sub:'Futebol, tênis, corrida — conversas sobre esporte com nativos.',phrases:[
+    {en:"He absolutely bossed that match from start to finish.",pt:"Ele dominou completamente a partida do início ao fim.",level:'B2',tone:'Informal',use:'Comentário pós-jogo',ctx:'"Boss" como verbo = dominar com autoridade. Muito usado por comentaristas britânicos.',vars:'"He owned the midfield." · "He ran the show tonight."'},
+    {en:"They were on the back foot but managed to turn it around.",pt:"Estavam na defensiva mas conseguiram virar.",level:'B2',tone:'Informal',use:'Análise de jogo',ctx:'"On the back foot" = na defensiva. "Turn it around" = virar o jogo.',vars:'"They were up against it." · "Their backs were against the wall."'},
+    {en:"He left everything on the pitch — you can't ask for more than that.",pt:"Ele deixou tudo em campo — não dá para pedir mais.",level:'B1+',tone:'Informal',use:'Elogiar esforço de um jogador',ctx:'"Leave everything on the pitch" = dar o máximo. Expressão muito emocional.',vars:'"He gave 110%." · "He ran himself into the ground."'},
+  ]},
+  {id:'series',icon:'🎬',name:'Séries & Filmes',color:'#8B6DB0',pale:'#F0EAF7',sub:'Gírias e expressões que você ouve nas séries mas não acha no dicionário.',phrases:[
+    {en:"I did not see that coming. That plot twist was insane.",pt:"Não esperava isso. Essa virada de roteiro foi absurda.",level:'B1+',tone:'Informal',use:'Reagindo a episódio',ctx:'"I didn\'t see that coming" = não previ. "Plot twist" = virada inesperada.',vars:'"That came out of nowhere." · "My jaw literally dropped."'},
+    {en:"It's a slow burn, but once it picks up it's absolutely gripping.",pt:"Começa devagar, mas quando engrana é envolvente.",level:'B2',tone:'Informal',use:'Recomendando uma série',ctx:'"Slow burn" = série que desenvolve devagar. "Gripping" = que prende.',vars:'"Give it 3 episodes — it gets really good." · "It\'s a slow starter."'},
+    {en:"The cinematography is stunning, but the pacing is all over the place.",pt:"A fotografia é deslumbrante, mas o ritmo está inconsistente.",level:'C1',tone:'Crítico',use:'Análise crítica de filme',ctx:'"Pacing" = ritmo narrativo. "All over the place" = inconsistente.',vars:'"Beautiful but narratively messy." · "Style over substance."'},
+  ]},
+  {id:'journalism',icon:'📰',name:'Jornalismo',color:'#2C3E50',pale:'#EBF0F5',sub:'Inglês de notícias, análise política, economia — o vocabulário da informação global.',phrases:[
+    {en:"The move signals a broader shift in the company's strategic direction.",pt:"O movimento sinaliza uma mudança mais ampla na direção estratégica.",level:'B2',tone:'Formal',use:'Artigos de negócios / tech',ctx:'"Signal" como verbo = indicar. "Broader shift" = mudança mais ampla. Padrão do jornalismo econômico.',vars:'"The announcement marks a turning point..." · "The decision underscores..."'},
+    {en:"Officials were tight-lipped about the details, citing ongoing negotiations.",pt:"Autoridades foram discretas, citando negociações em andamento.",level:'C1',tone:'Formal',use:'NYT, BBC, The Economist',ctx:'"Tight-lipped" = relutante em falar. Vocabulário típico de jornalismo político.',vars:'"Officials declined to comment." · "Sources familiar with the matter say..."'},
+    {en:"The data paints a more nuanced picture than the headline suggests.",pt:"Os dados mostram um cenário mais matizado do que o título sugere.",level:'C1',tone:'Formal',use:'Análise crítica de notícias',ctx:'"Paint a picture" = retratar. "Nuanced" = com nuances. Essencial para leitura crítica.',vars:'"The full story is more complicated." · "Reading between the lines..."'},
+  ]},
+  {id:'hobbies',icon:'🎯',name:'Hobbies',color:'#B94A00',pale:'#FDF0E6',sub:'Fotografia, música, tecnologia, culinária — o inglês das suas paixões.',phrases:[
+    {en:"I've been really getting into street photography lately. There's something raw about it.",pt:"Tenho me aprofundado em fotografia de rua. Tem algo de cru nela.",level:'B2',tone:'Informal',use:'Conversa sobre hobbies criativos',ctx:'"Get into" = mergulhar. "Raw" = cru, autêntico. Linguagem de entusiastas.',vars:'"I\'ve been obsessing over..." · "I\'ve gone deep on this."'},
+    {en:"I'm always tinkering with something in my free time. Right now it's home automation.",pt:"Estou sempre mexendo em alguma coisa. Agora é automação residencial.",level:'B2',tone:'Informal',use:'Hobby técnico',ctx:'"Tinker" = mexer criativamente. Usado para hobbies de tech e eletrônica.',vars:'"I\'ve been geeking out on..." · "I love nerding out about this."'},
+  ]},
+  {id:'gospel',icon:'✝️',name:'Evangelho',color:'#1A5C5C',pale:'#E6F4F4',sub:'Fé, escritura, oração, comunidade — o inglês espiritual para estudo e pregação.',phrases:[
+    {en:"The passage that really resonates with me is where Jesus says, 'Come to me, all who are weary.'",pt:"A passagem que ressoa comigo é onde Jesus diz, 'Venham a mim, todos os que estão cansados.'",level:'B2',tone:'Devocional',use:'Estudo bíblico em inglês',ctx:'"Resonate" = ressoar profundamente. "Passage" = trecho bíblico. "Weary" = cansado profundamente.',vars:'"This verse speaks to me deeply." · "I keep coming back to this passage."'},
+    {en:"What strikes me about this story is how Jesus meets people exactly where they are.",pt:"O que me impressiona é como Jesus encontra as pessoas exatamente onde elas estão.",level:'B2',tone:'Devocional/Pregação',use:'Reflexão em grupo / pregação',ctx:'"Strike" = impressionar súbita e fortemente. "Meet someone where they are" = encontrar sem julgamento.',vars:'"What I find beautiful about this..." · "Notice how Jesus doesn\'t wait for them."'},
+    {en:"We don't have to have it all together. That's the whole point of grace.",pt:"Não precisamos estar com tudo resolvido. Esse é todo o ponto da graça.",level:'B1+',tone:'Informal/Devocional',use:'Conversas de fé, testemunho',ctx:'"Have it all together" = ter a vida em ordem. Expressão comum em comunidade cristã americana.',vars:'"We come as we are." · "Grace doesn\'t wait for us to be ready."'},
+    {en:"The Spirit intercedes for us with groanings too deep for words.",pt:"O Espírito intercede por nós com gemidos indizíveis.",level:'C1',tone:'Bíblico',use:'Romanos 8:26 — leitura bíblica',ctx:'"Intercede" = interceder. "Groanings" = gemidos. "Too deep for words" = indizível. Vocabulário bíblico clássico.',vars:'NLT: "the Holy Spirit prays for us with groanings that cannot be expressed in words."'},
+  ]},
+  {id:'tech',icon:'🤖',name:'Tech & IA',color:'#8B6DB0',pale:'#F0EAF7',sub:'O inglês de tecnologia, IA e inovação — vocabulário do seu universo profissional.',phrases:[
+    {en:"The real bottleneck isn't compute — it's the quality of the feedback loop.",pt:"O verdadeiro gargalo não é a computação — é a qualidade do loop de feedback.",level:'B2',tone:'Técnico',use:'Discussões sobre IA / produto',ctx:'"Bottleneck" = gargalo. "Compute" = poder computacional (informal). "Feedback loop" = ciclo de retroalimentação.',vars:'"The limiting factor here is..." · "Where we\'re leaving performance on the table..."'},
+    {en:"We need to think about the blast radius if this goes wrong.",pt:"Precisamos pensar no raio de impacto se isso der errado.",level:'B2',tone:'Técnico',use:'Análise de risco em tech',ctx:'"Blast radius" = metáfora para alcance do impacto de uma falha. Cloud, segurança.',vars:'"What\'s our downside if this fails?" · "How contained is the failure mode?"'},
+    {en:"We're moving from rule-based systems to model-driven decisions, and that's a fundamental shift.",pt:"Saindo de sistemas baseados em regras para decisões orientadas por modelo.",level:'C1',tone:'Técnico/Formal',use:'Apresentações de tech para executivos',ctx:'"Rule-based" vs "model-driven" = dicotomia central em IA aplicada.',vars:'"From deterministic to probabilistic systems." · "A paradigm shift in how we approach..."'},
+  ]},
+  {id:'social',icon:'❤️',name:'Social & Emocional',color:'#7A2040',pale:'#F8E8EE',sub:'Empatia, desculpas, gratidão, conflito — o inglês das relações humanas reais.',phrases:[
+    {en:"I really appreciate you taking the time. That means a lot.",pt:"Realmente agradeço por você ter dedicado seu tempo.",level:'B1+',tone:'Warm',use:'Gratidão genuína',ctx:'"Take the time" = dedicar tempo (implica esforço). "That means a lot" = muito mais caloroso que "thank you".',vars:'"I\'m genuinely touched by this." · "That was incredibly thoughtful."'},
+    {en:"I hear you. I can see why that would be frustrating.",pt:"Eu te ouço. Consigo entender por que isso seria frustrante.",level:'B2',tone:'Empático',use:'Conflitos / escuta ativa',ctx:'"I hear you" = reconhecimento sem concordância. "I can see why" = validação da perspectiva.',vars:'"That makes total sense." · "I can only imagine how that felt."'},
+    {en:"I could have handled that better, and I'm sorry.",pt:"Eu poderia ter lidado com isso melhor, e sinto muito.",level:'B2',tone:'Honesto',use:'Desculpas sinceras',ctx:'Assume responsabilidade sem exagero. Mais maduro que "I\'m sorry if you felt...".',vars:'"I got that wrong, and I own it." · "That was on me."'},
+  ]},
+];
+let emCurCat=null,emCurLv='all';
+(function buildEmCats(){
+  const g=document.getElementById('em-cat-grid');
+  EM_CATS.forEach(cat=>{
+    const b=document.createElement('button');
+    b.className='em-cat-btn';
+    b.innerHTML=`<div class="em-cat-ico">${cat.icon}</div><div class="em-cat-nm">${cat.name}</div>`;
+    b.onclick=()=>emSelectCat(cat,b);
+    g.appendChild(b);
+  });
+})();
+function emSelectCat(cat,btn){
+  document.querySelectorAll('.em-cat-btn').forEach(b=>{b.style.borderColor='';b.style.color='';b.style.background='#fff';});
+  btn.style.borderColor=cat.color;btn.style.color=cat.color;
+  emCurCat=cat.id;emCurLv='all';
+  document.querySelectorAll('.em-lf').forEach((f,i)=>f.classList.toggle('on',i===0));
+  document.getElementById('em-ph-icon').style.background=cat.pale;
+  document.getElementById('em-ph-icon').textContent=cat.icon;
+  document.getElementById('em-ph-title').textContent=cat.name;
+  document.getElementById('em-ph-sub').textContent=cat.sub;
+  emRenderPhrases(cat.phrases);
+  const d=document.getElementById('em-ph-display');
+  d.style.display='block';
+  setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),50);
+}
+function emRenderPhrases(phrases){
+  const cat=EM_CATS.find(c=>c.id===emCurCat);
+  const list=document.getElementById('em-phrase-list');
+  const filtered=emCurLv==='all'?phrases:phrases.filter(p=>p.level===emCurLv);
+  list.innerHTML='';
+  const lvC={'B1+':`background:${cat.pale};color:${cat.color}`,'B2':'background:#E8F5EE;color:#3E9C6D','C1':'background:#F0EAF7;color:#8B6DB0'};
+  filtered.forEach((p,i)=>{
+    const d=document.createElement('div');
+    d.className='em-phrase';
+    d.style.setProperty('--c',cat.color);
+    d.innerHTML=`<div class="em-ph-row"><div style="flex:1"><div class="em-ph-badges"><span class="em-ph-lv" style="${lvC[p.level]}">${p.level}</span><span class="em-ph-tone">${p.tone}</span></div><div class="em-ph-en">"${p.en}"</div><div class="em-ph-pt">${p.pt}</div><div class="em-ph-use">📍 ${p.use}</div></div><button class="em-ph-toggle" onclick="emTogglePh(${i})" id="empt-${i}">+</button></div><div class="em-ph-body" id="emphb-${i}"><div class="em-ph-detail"><div><label>Contexto & Por que usar</label><p>${p.ctx}</p></div><div><label>Variações</label><div class="em-ph-var"><div class="em-ph-var-lbl">Alternativas</div><div class="em-ph-var-txt">${p.vars}</div></div></div></div><button class="em-anki-btn" onclick="emShowAnki(${i})">🃏 Gerar Card Anki</button><div class="em-anki-out" id="emao-${i}"></div></div>`;
+    list.appendChild(d);
+  });
+}
+function emTogglePh(i){const b=document.getElementById('emphb-'+i),t=document.getElementById('empt-'+i),o=b.classList.toggle('on');t.textContent=o?'−':'+';}
+function emLv(lv,btn){emCurLv=lv;document.querySelectorAll('.em-lf').forEach(f=>f.classList.remove('on'));btn.classList.add('on');const cat=EM_CATS.find(c=>c.id===emCurCat);if(cat)emRenderPhrases(cat.phrases);}
+function emShowAnki(i){
+  const cat=EM_CATS.find(c=>c.id===emCurCat);
+  const filtered=emCurLv==='all'?cat.phrases:cat.phrases.filter(p=>p.level===emCurLv);
+  const p=filtered[i];
+  const words=p.en.split(' ');let cloze=p.en;
+  for(let w of words){const clean=w.replace(/[^a-zA-Z]/g,'');if(clean.length>4){cloze=p.en.replace(w,`{{c1::${clean}}}`);break;}}
+  const o=document.getElementById('emao-'+i);
+  o.innerHTML=`<span style="color:#CF9126;font-weight:700">// Cloze — cole no Anki</span>\n${cloze}\n\n<span style="color:rgba(255,255,255,.4)">Cat: ${cat.name} · ${p.tone}\nTradução: ${p.pt}\nUso: ${p.use}\nVariações: ${p.vars}</span>`;
+  o.classList.toggle('on');
+}
+
 </script>
 </body>
 </html>
