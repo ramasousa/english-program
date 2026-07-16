@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit de Inglês B2 → C1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@400;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBF7EC; --paper2:#F3ECDA; --ink:#2C3A54; --ink-soft:#5b667d;
+  --line:#e7ddc6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink);
+  font-family:'Nunito',system-ui,sans-serif;
+  background:
+    radial-gradient(circle at 20% 0%, #fffdf6, transparent 60%),
+    repeating-linear-gradient(0deg, transparent, transparent 31px, #efe7d3 31px, #efe7d3 32px),
+    var(--paper);
+  line-height:1.5;
+}
+.wrap{max-width:1040px; margin:0 auto; padding:26px 18px 80px}
+
+/* ---------- COVER ---------- */
+.cover{position:relative; background:#fff; border:1px solid var(--line);
+  border-radius:26px; padding:40px 34px 34px; margin-bottom:34px;
+  box-shadow:0 18px 40px -26px rgba(44,58,84,.4);}
+.eyebrow{font-family:'Kalam';letter-spacing:.14em;text-transform:uppercase;
+  font-size:.72rem;color:var(--ink-soft);margin:0 0 6px}
+.cover h1{font-family:'Caveat';font-weight:700;font-size:clamp(3rem,9vw,5.4rem);
+  line-height:.92;margin:0 0 14px;color:var(--ink)}
+.cover h1 .lv{color:#E76F51}
+.cover h1 .to{color:#8B6DB0}
+.lede{max-width:60ch;font-size:1.02rem;color:var(--ink-soft);margin:0 0 22px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{font-family:'Kalam';font-size:.82rem;font-weight:700;color:#fff;
+  background:var(--c);padding:5px 12px;border-radius:30px;white-space:nowrap}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.toc-col h4{display:flex;align-items:center;gap:8px;font-size:1rem;margin:0 0 8px;
+  font-family:'Kalam';color:var(--ink)}
+.toc a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);
+  padding:7px 10px;border-radius:12px;border:1px solid transparent;font-weight:600;font-size:.95rem;
+  transition:background .15s,border-color .15s}
+.toc a:hover,.toc a:focus-visible{background:var(--paper);border-color:var(--line)}
+.toc a .n{font-family:'Caveat';font-size:1.35rem;font-weight:700;color:#b9a884;min-width:26px}
+.print-btn{margin-top:26px;font-family:'Nunito';font-weight:800;font-size:.98rem;
+  cursor:pointer;background:var(--ink);color:#fff;border:none;border-radius:14px;
+  padding:13px 22px;box-shadow:0 8px 20px -8px rgba(44,58,84,.7)}
+.print-btn:hover{background:#1f2b41}
+
+/* ---------- LEVEL BADGE ---------- */
+.level{font-family:'Kalam';font-weight:700;font-size:.82rem;color:#fff;
+  padding:3px 12px;border-radius:30px;letter-spacing:.04em}
+.level-B2{background:#3E9C6D}
+.level-C1{background:#8B6DB0}
+
+/* ---------- CARD ---------- */
+.card{position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:24px;padding:40px 30px 30px;margin:0 0 30px;
+  box-shadow:0 16px 38px -28px rgba(44,58,84,.55);overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;
+  background:var(--card-acc);opacity:.9}
+.spiral{position:absolute;top:9px;left:26px;right:26px;display:flex;justify-content:space-between;
+  pointer-events:none}
+.spiral i{width:9px;height:12px;border-radius:6px;background:linear-gradient(180deg,#d7cbb0,#f0e9d8);
+  box-shadow:inset 0 -1px 1px rgba(0,0,0,.15)}
+.tape{position:absolute;top:-12px;right:44px;width:96px;height:30px;transform:rotate(6deg);
+  background:repeating-linear-gradient(45deg,rgba(233,169,60,.5) 0 7px,rgba(233,169,60,.28) 7px 14px);
+  border:1px solid rgba(233,169,60,.4)}
+.cover-tape{right:auto;left:40px;top:-13px;transform:rotate(-5deg);
+  background:repeating-linear-gradient(45deg,rgba(217,107,160,.5) 0 7px,rgba(217,107,160,.28) 7px 14px);
+  border-color:rgba(217,107,160,.4)}
+
+.card-head{display:flex;align-items:center;gap:16px;margin:6px 0 16px}
+.idx{font-family:'Caveat';font-weight:700;font-size:2.9rem;line-height:1;color:var(--card-acc);
+  opacity:.85;min-width:58px}
+.titles{flex:1;min-width:0}
+.titles h2{font-family:'Caveat';font-weight:700;font-size:2.3rem;line-height:.98;margin:0;color:var(--ink)}
+.titles .sub{font-family:'Kalam';font-size:.96rem;color:var(--ink-soft);margin:2px 0 0}
+
+/* ---------- CONCEPT ---------- */
+.concept{position:relative;border:2px dashed var(--card-acc);border-radius:18px;
+  padding:16px 18px 14px;margin:0 0 22px;background:#fffdf7}
+.concept-tag{position:absolute;top:-11px;left:16px;background:var(--card-acc);color:#fff;
+  font-family:'Kalam';font-weight:700;font-size:.74rem;letter-spacing:.05em;
+  padding:2px 11px;border-radius:20px;text-transform:uppercase}
+.concept p{margin:4px 0 0;font-size:1.04rem}
+
+/* ---------- SECTIONS ---------- */
+.sections{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:14px;margin-bottom:22px}
+.sec{background:var(--tint);border:1px solid color-mix(in srgb,var(--acc) 30%,transparent);
+  border-left:5px solid var(--acc);border-radius:14px;padding:12px 15px 14px}
+.sec-head{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.sec-head .badge{width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;
+  font-weight:800;font-size:.82rem;display:grid;place-items:center;flex:none}
+.sec-ico{font-size:1.02rem}
+.sec-head h3{margin:0;font-family:'Kalam';font-weight:700;font-size:1.04rem;color:var(--acc)}
+.sec-body{font-size:.94rem;color:var(--ink)}
+.sec-body b{color:var(--ink)}
+
+.ex{margin:5px 0;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:baseline}
+.ex .en{grid-column:1;font-weight:700}
+.ex .arr{grid-column:1;color:var(--acc);font-weight:800;justify-self:start;display:none}
+.ex .pt{grid-column:1;font-style:italic;color:var(--ink-soft);font-size:.9rem}
+.line{display:flex;gap:7px;align-items:flex-start;margin:4px 0}
+.mk{font-weight:800;flex:none}
+.mk.x{color:#D64545}
+.mk.v{color:#3E9C6D}
+.note{font-size:.85rem;color:var(--ink-soft);font-style:italic;margin:6px 0 0}
+.tick{margin:4px 0 0;padding-left:18px}
+.tick li{margin:2px 0}
+
+/* ---------- EXERCISE ---------- */
+.exercise{background:#fff;border:2px solid var(--card-acc);border-radius:16px;padding:14px 18px 16px}
+.ex-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.ex-head .ex-ico{font-size:1.1rem}
+.ex-head h3{margin:0;font-family:'Kalam';font-weight:700;font-size:1.12rem;color:var(--card-acc)}
+.ex-list{margin:0;padding-left:22px}
+.ex-list li{margin:5px 0;font-size:.96rem}
+.ex-list .q{font-weight:600}
+.answers{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+.answers summary{cursor:pointer;font-family:'Kalam';font-weight:700;color:var(--card-acc);
+  list-style:none;display:inline-flex;align-items:center;gap:6px}
+.answers summary::before{content:"▸";transition:transform .15s}
+.answers[open] summary::before{transform:rotate(90deg)}
+.answers summary:focus-visible{outline:2px solid var(--card-acc);outline-offset:3px;border-radius:4px}
+.answers p{margin:8px 0 0;font-size:.94rem;color:var(--ink-soft)}
+.answers p b{color:var(--ink)}
+
+.foot{text-align:center;font-family:'Kalam';color:var(--ink-soft);font-size:.9rem;margin-top:10px}
+
+@media (max-width:560px){
+  .toc{grid-template-columns:1fr}
+  .card{padding:38px 18px 22px}
+  .idx{font-size:2.3rem;min-width:46px}
+  .titles h2{font-size:1.9rem}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none}}
+
+/* ---------- PRINT ---------- */
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .no-print{display:none!important}
+  .cover{box-shadow:none;border-color:#ccc;page-break-after:always}
+  .card{box-shadow:none;border-color:#ccc;page-break-inside:avoid;page-break-before:always;margin:0}
+  .answers[open] summary::before,.answers summary{color:var(--card-acc)}
+  .answers{display:block!important}
+  .answers p{display:block!important}
+  details{display:block}
+  details > summary{display:none}
+  details > p{display:block}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+    <section class="cover">
+      <span class="tape cover-tape" aria-hidden="true"></span>
+      <p class="eyebrow">Clube de Estudos · Inglês</p>
+      <h1>Kit de Gramática<br><span class="lv">B2 <span class="to">→</span> C1</span></h1>
+      <p class="lede">Quinze cards no estilo mapa mental para dominar as estruturas que separam o intermediário do avançado. Cada card traz conceito central, exemplos com tradução, o erro mais comum e um mini-exercício.</p>
+
+      <div class="legend">
+        <span class="chip" style="--c:#3E9C6D">⭐ Regra</span>
+        <span class="chip" style="--c:#3B7EA1">🔧 Estrutura</span>
+        <span class="chip" style="--c:#E76F51">💬 Exemplos</span>
+        <span class="chip" style="--c:#8B6DB0">🎯 Uso</span>
+        <span class="chip" style="--c:#CF9126">📌 Dica</span>
+        <span class="chip" style="--c:#D64545">⚠️ Erro comum</span>
+      </div>
+
+      <div class="toc">
+        <div class="toc-col">
+          <h4><span class="level level-B2">B2</span> Consolidar</h4>
+          <a href="#card-1"><span class="n">01</span>Present Perfect vs Past Simple</a><a href="#card-2"><span class="n">02</span>Conditionals</a><a href="#card-3"><span class="n">03</span>Passive Voice</a><a href="#card-4"><span class="n">04</span>Reported Speech</a><a href="#card-5"><span class="n">05</span>Relative Clauses</a><a href="#card-6"><span class="n">06</span>Modals of Deduction</a><a href="#card-7"><span class="n">07</span>Gerunds vs Infinitives</a><a href="#card-8"><span class="n">08</span>used to / be used to / get used to</a><a href="#card-9"><span class="n">09</span>Future Forms</a>
+        </div>
+        <div class="toc-col">
+          <h4><span class="level level-C1">C1</span> Avançar</h4>
+          <a href="#card-10"><span class="n">10</span>Inversion for Emphasis</a><a href="#card-11"><span class="n">11</span>Cleft Sentences</a><a href="#card-12"><span class="n">12</span>Unreal Past</a><a href="#card-13"><span class="n">13</span>Discourse Markers & Linking</a><a href="#card-14"><span class="n">14</span>Advanced Modals in the Past</a><a href="#card-15"><span class="n">15</span>Collocations & Idioms</a>
+        </div>
+      </div>
+      <button class="print-btn no-print" onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button>
+    </section>
+
+    <article class="card" id="card-1" style="--card-acc:#E76F51">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">01</div>
+        <div class="titles">
+          <h2>Present Perfect vs Past Simple</h2>
+          <p class="sub">O passado que continua × o passado fechado</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>O <b>present perfect</b> liga o passado ao presente (tempo indefinido). O <b>past simple</b> descreve uma ação concluída num momento definido.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Regra de ouro</h3></div>
+          <div class="sec-body">Se o <b>quando</b> é conhecido e terminado (yesterday, in 2019, ago) → <b>past simple</b>. Se o foco é a experiência ou o resultado <b>até agora</b> → <b>present perfect</b>.</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Estrutura</h3></div>
+          <div class="sec-body">have / has + <b>past participle</b> (present perfect).<br>did / didn't + base para negativa e pergunta no past simple.</div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">🕐</span><h3>Marcadores de tempo</h3></div>
+          <div class="sec-body"><b>PP:</b> ever, never, already, yet, just, so far, since, for, recently.<br><b>PS:</b> yesterday, last week, ago, in 2010, when.</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">I've lived here for ten years.</span><span class="arr">→</span><span class="pt">Moro aqui há dez anos (e ainda moro).</span></p><p class="ex"><span class="en">I lived in Rio for ten years.</span><span class="arr">→</span><span class="pt">Morei no Rio por dez anos (não moro mais).</span></p><p class="ex"><span class="en">Have you ever tried sushi?</span><span class="arr">→</span><span class="pt">Você já experimentou sushi?</span></p><p class="ex"><span class="en">She has just left.</span><span class="arr">→</span><span class="pt">Ela acabou de sair.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">🔗</span><h3>Since × For</h3></div>
+          <div class="sec-body"><b>since</b> + ponto no tempo: since 2020, since Monday.<br><b>for</b> + duração: for two hours, for ages.</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>I have seen him yesterday.</span></p><p class="line ok"><span class="mk v">✓</span><span>I saw him yesterday.</span></p><p class="note">Tempo definido → sempre past simple.</p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">I ___ (finish) my homework already.</span></li><li><span class="q">They ___ (go) to Paris last summer.</span></li><li><span class="q">___ you ever ___ (be) to Japan?</span></li><li><span class="q">We ___ (know) each other since 2015.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> have finished  ·  <b>2.</b> went  ·  <b>3.</b> Have / been  ·  <b>4.</b> have known</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-2" style="--card-acc:#3B7EA1">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">02</div>
+        <div class="titles">
+          <h2>Conditionals</h2>
+          <p class="sub">As frases com "if" e seus quatro tipos</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>As condicionais ligam uma <b>condição</b> (if) a um <b>resultado</b>. O tipo muda conforme a probabilidade e o tempo.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Os quatro tipos</h3></div>
+          <div class="sec-body"><b>Zero</b> – fatos e verdades.<br><b>1st</b> – futuro real e provável.<br><b>2nd</b> – presente/futuro irreal ou improvável.<br><b>3rd</b> – passado irreal (não aconteceu).</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Estrutura</h3></div>
+          <div class="sec-body"><b>0:</b> If + present, present.<br><b>1st:</b> If + present, <b>will</b> + base.<br><b>2nd:</b> If + past, <b>would</b> + base.<br><b>3rd:</b> If + past perfect, <b>would have</b> + participle.</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">If you heat ice, it melts.</span><span class="arr">→</span><span class="pt">Se você aquece o gelo, ele derrete.</span></p><p class="ex"><span class="en">If it rains, we'll stay home.</span><span class="arr">→</span><span class="pt">Se chover, ficaremos em casa.</span></p><p class="ex"><span class="en">If I had money, I'd travel.</span><span class="arr">→</span><span class="pt">Se eu tivesse dinheiro, viajaria.</span></p><p class="ex"><span class="en">If I had studied, I'd have passed.</span><span class="arr">→</span><span class="pt">Se eu tivesse estudado, teria passado.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">🔀</span><h3>Mixed conditional</h3></div>
+          <div class="sec-body">Condição no passado × resultado no presente:<br><p class="ex"><span class="en">If I had saved money, I'd be rich now.</span><span class="arr">→</span><span class="pt">Se eu tivesse poupado, eu seria rico agora.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">🔁</span><h3>Alternativas a "if"</h3></div>
+          <div class="sec-body"><b>unless</b> (= if not), <b>as long as</b>, <b>provided that</b>, <b>in case</b>.</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>If I will see him…</span></p><p class="line ok"><span class="mk v">✓</span><span>If I see him…</span></p><p class="line err"><span class="mk x">✗</span><span>If I would have…</span></p><p class="line ok"><span class="mk v">✓</span><span>If I had…</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">If I ___ (be) you, I'd apologize.</span></li><li><span class="q">If she ___ (study) harder, she would have passed.</span></li><li><span class="q">If you heat water, it ___ (boil).</span></li><li><span class="q">We'll go out if it ___ (stop) raining.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> were  ·  <b>2.</b> had studied  ·  <b>3.</b> boils  ·  <b>4.</b> stops</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-3" style="--card-acc:#2E9B9B">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">03</div>
+        <div class="titles">
+          <h2>Passive Voice</h2>
+          <p class="sub">Quando o foco é a ação, não quem a faz</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>A <b>passiva</b> destaca o que acontece com o objeto. Estrutura base: <b>be + past participle</b>.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Quando usar</h3></div>
+          <div class="sec-body">Quando o agente é <b>desconhecido</b>, <b>óbvio</b> ou <b>irrelevante</b>; para dar foco ao resultado; e em tom mais formal ou impessoal.</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Estrutura por tempo</h3></div>
+          <div class="sec-body">present: is/are done<br>past: was/were done<br>present perfect: has/have been done<br>future: will be done<br>modal: must be done</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">English is spoken here.</span><span class="arr">→</span><span class="pt">Inglês é falado aqui.</span></p><p class="ex"><span class="en">The bridge was built in 1920.</span><span class="arr">→</span><span class="pt">A ponte foi construída em 1920.</span></p><p class="ex"><span class="en">The report has been sent.</span><span class="arr">→</span><span class="pt">O relatório foi enviado.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">👤</span><h3>by + agente</h3></div>
+          <div class="sec-body">Use <b>by</b> só quando quem fez a ação importa:<br><p class="ex"><span class="en">The novel was written by Machado.</span><span class="arr">→</span><span class="pt">O romance foi escrito por Machado.</span></p><p class="note">Senão, omita o agente.</p></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">📌</span><h3>Estruturas úteis</h3></div>
+          <div class="sec-body">Dois objetos: <b>He was given a prize.</b><br>Relatos: <b>It is said that… / He is thought to be…</b></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>The house was build.</span></p><p class="line ok"><span class="mk v">✓</span><span>The house was built.</span></p><p class="line err"><span class="mk x">✗</span><span>It was happened.</span></p><p class="line ok"><span class="mk v">✓</span><span>It happened.</span></p><p class="note">Verbos intransitivos (happen, arrive) não têm passiva.</p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">They cancelled the meeting.</span></li><li><span class="q">Someone has stolen my bike.</span></li><li><span class="q">People speak Portuguese in Brazil.</span></li><li><span class="q">They will announce the results.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> The meeting was cancelled.  ·  <b>2.</b> My bike has been stolen.  ·  <b>3.</b> Portuguese is spoken in Brazil.  ·  <b>4.</b> The results will be announced.</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-4" style="--card-acc:#8B6DB0">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">04</div>
+        <div class="titles">
+          <h2>Reported Speech</h2>
+          <p class="sub">Contar o que alguém disse</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>No <b>discurso indireto</b>, geralmente "voltamos" o tempo verbal um passo (backshift).</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Backshift</h3></div>
+          <div class="sec-body">present → past<br>past → past perfect<br>will → would<br>can → could<br>must → had to</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Say × Tell</h3></div>
+          <div class="sec-body"><b>tell</b> + pessoa: <i>tell me, tell her</i>.<br><b>say</b> (sem pessoa): <i>say that…</i></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">"I'm tired." → He said he was tired.</span><span class="arr">→</span><span class="pt">Ele disse que estava cansado.</span></p><p class="ex"><span class="en">"I'll call you." → She said she would call me.</span><span class="arr">→</span><span class="pt">Ela disse que me ligaria.</span></p><p class="ex"><span class="en">"I saw it." → He said he had seen it.</span><span class="arr">→</span><span class="pt">Ele disse que tinha visto.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">❓</span><h3>Perguntas indiretas</h3></div>
+          <div class="sec-body">Use <b>ask + if/whether</b> (sim/não) ou <b>wh-word</b>, com ordem de afirmativa e sem do/does:<br><p class="ex"><span class="en">"Where do you live?"</span><span class="arr">→</span><span class="pt">She asked where I lived.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">📍</span><h3>Tempo e lugar</h3></div>
+          <div class="sec-body">now → then · today → that day · tomorrow → the next day · here → there · this → that</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>He asked where do I live.</span></p><p class="line ok"><span class="mk v">✓</span><span>He asked where I lived.</span></p><p class="line err"><span class="mk x">✗</span><span>She said me…</span></p><p class="line ok"><span class="mk v">✓</span><span>She told me… / She said…</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">"I am busy." → He said…</span></li><li><span class="q">"Do you like it?" → She asked…</span></li><li><span class="q">"I'll help." → They said…</span></li><li><span class="q">"Where are you?" → He asked…</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> He said (that) he was busy.  ·  <b>2.</b> She asked if I liked it.  ·  <b>3.</b> They said (that) they would help.  ·  <b>4.</b> He asked where I was.</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-5" style="--card-acc:#3E9C6D">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">05</div>
+        <div class="titles">
+          <h2>Relative Clauses</h2>
+          <p class="sub">who, which, that, whose, where, when</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>As <b>orações relativas</b> dão informação sobre um substantivo, ligando duas ideias numa frase só.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Defining × Non-defining</h3></div>
+          <div class="sec-body"><b>Defining</b> = informação essencial, sem vírgulas.<br><b>Non-defining</b> = informação extra, entre vírgulas, e <b>nunca</b> usa "that".</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Os pronomes</h3></div>
+          <div class="sec-body"><b>who</b> (pessoas) · <b>which</b> (coisas) · <b>that</b> (ambos, só defining) · <b>whose</b> (posse) · <b>where</b> (lugar) · <b>when</b> (tempo)</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">The man who called is my boss.</span><span class="arr">→</span><span class="pt">O homem que ligou é meu chefe.</span></p><p class="ex"><span class="en">My car, which is old, still runs.</span><span class="arr">→</span><span class="pt">Meu carro, que é velho, ainda funciona.</span></p><p class="ex"><span class="en">The town where I grew up…</span><span class="arr">→</span><span class="pt">A cidade onde eu cresci…</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">✂️</span><h3>Omitir o pronome</h3></div>
+          <div class="sec-body">Pode omitir quando é <b>objeto</b>: <i>The book (that) I read.</i><br>Não omita quando é <b>sujeito</b>.</div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">📎</span><h3>Preposições</h3></div>
+          <div class="sec-body">Informal: <i>the person I spoke to.</i><br>Formal: <i>the person to whom I spoke.</i></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>My mother, that lives…</span></p><p class="line ok"><span class="mk v">✓</span><span>My mother, who lives…</span></p><p class="line err"><span class="mk x">✗</span><span>The house what I bought.</span></p><p class="line ok"><span class="mk v">✓</span><span>The house that/which I bought.</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">The woman ___ helped me was kind.</span></li><li><span class="q">Paris, ___ is in France, is beautiful.</span></li><li><span class="q">That's the house ___ I was born.</span></li><li><span class="q">The man ___ car was stolen called the police.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> who / that  ·  <b>2.</b> which  ·  <b>3.</b> where  ·  <b>4.</b> whose</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-6" style="--card-acc:#CF9126">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">06</div>
+        <div class="titles">
+          <h2>Modals of Deduction</h2>
+          <p class="sub">must, might, could, can't — quão certo você está</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p><b>must</b>, <b>might/may/could</b> e <b>can't</b> mostram o seu grau de certeza sobre algo.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Grau de certeza</h3></div>
+          <div class="sec-body"><b>must</b> = quase certo que SIM.<br><b>might / may / could</b> = talvez.<br><b>can't / couldn't</b> = quase certo que NÃO.</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>No presente</h3></div>
+          <div class="sec-body">modal + <b>be</b> + …<br><i>He must be tired. · She can't be serious.</i></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">⏪</span><h3>No passado</h3></div>
+          <div class="sec-body">modal + <b>have</b> + past participle.<br><i>must have been · might have gone · can't have known</i></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">The lights are off; they must be out.</span><span class="arr">→</span><span class="pt">As luzes estão apagadas; devem ter saído.</span></p><p class="ex"><span class="en">He might have missed the bus.</span><span class="arr">→</span><span class="pt">Ele pode ter perdido o ônibus.</span></p><p class="ex"><span class="en">You can't have finished already!</span><span class="arr">→</span><span class="pt">Você não pode ter terminado já!</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#2E9B9B;--tint:#E4F4F4">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">🔎</span><h3>may / might / could</h3></div>
+          <div class="sec-body">Quase intercambiáveis para possibilidade. <b>could</b> e <b>might</b> soam um pouco menos prováveis que <b>may</b>.</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>He must to be tired.</span></p><p class="line ok"><span class="mk v">✓</span><span>He must be tired.</span></p><p class="line err"><span class="mk x">✗</span><span>She can't have went.</span></p><p class="line ok"><span class="mk v">✓</span><span>She can't have gone.</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">She isn't answering — she ___ be busy. (provável)</span></li><li><span class="q">You ___ have seen a ghost! (impossível)</span></li><li><span class="q">He ___ have forgotten. (talvez)</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> must  ·  <b>2.</b> can't  ·  <b>3.</b> might / may / could</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-7" style="--card-acc:#D96BA0">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">07</div>
+        <div class="titles">
+          <h2>Gerunds vs Infinitives</h2>
+          <p class="sub">-ing ou to + verbo?</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>Alguns verbos pedem <b>-ing</b>, outros pedem <b>to + verbo</b> — e alguns aceitam os dois, às vezes mudando o sentido.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">🟢</span><h3>Verbo + -ing</h3></div>
+          <div class="sec-body">enjoy, avoid, mind, finish, suggest, keep, practise, can't stand, look forward to</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔵</span><h3>Verbo + to</h3></div>
+          <div class="sec-body">want, decide, hope, plan, agree, promise, offer, manage, refuse, learn</div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">🔤</span><h3>Depois de preposição</h3></div>
+          <div class="sec-body">Sempre <b>-ing</b>: good at <b>singing</b>, interested in <b>learning</b>, instead of <b>waiting</b>.</div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">🔀</span><h3>Muda o sentido</h3></div>
+          <div class="sec-body">remember <b>to do</b> (lembrar de fazer) × remember <b>doing</b> (lembrar de ter feito)<br>stop <b>to do</b> (parar p/ fazer) × stop <b>doing</b> (parar de fazer)<br>try <b>to do</b> (tentar) × try <b>doing</b> (experimentar)</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">I enjoy reading.</span><span class="arr">→</span><span class="pt">Gosto de ler.</span></p><p class="ex"><span class="en">She decided to leave.</span><span class="arr">→</span><span class="pt">Ela decidiu ir embora.</span></p><p class="ex"><span class="en">Remember to lock the door.</span><span class="arr">→</span><span class="pt">Lembre-se de trancar a porta.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>I enjoy to read.</span></p><p class="line ok"><span class="mk v">✓</span><span>I enjoy reading.</span></p><p class="line err"><span class="mk x">✗</span><span>I want going.</span></p><p class="line ok"><span class="mk v">✓</span><span>I want to go.</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">I can't stand ___ (wait).</span></li><li><span class="q">They agreed ___ (help).</span></li><li><span class="q">She's good at ___ (cook).</span></li><li><span class="q">Please remember ___ (call) me.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> waiting  ·  <b>2.</b> to help  ·  <b>3.</b> cooking  ·  <b>4.</b> to call</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-8" style="--card-acc:#2E9B9B">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">08</div>
+        <div class="titles">
+          <h2>used to / be used to / get used to</h2>
+          <p class="sub">Três estruturas parecidas, sentidos diferentes</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>Parecem iguais, mas: <b>hábito passado</b>, <b>estar acostumado</b> e <b>se acostumando</b>.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">1️⃣</span><h3>used to + base</h3></div>
+          <div class="sec-body">Hábito ou estado do passado que não existe mais.<br><p class="ex"><span class="en">I used to smoke.</span><span class="arr">→</span><span class="pt">Eu costumava fumar.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">2️⃣</span><h3>be used to + -ing</h3></div>
+          <div class="sec-body">Estar acostumado a algo (estado atual).<br><p class="ex"><span class="en">I'm used to waking up early.</span><span class="arr">→</span><span class="pt">Estou acostumado a acordar cedo.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">3️⃣</span><h3>get used to + -ing</h3></div>
+          <div class="sec-body">O processo de se acostumar.<br><p class="ex"><span class="en">You'll get used to the noise.</span><span class="arr">→</span><span class="pt">Você vai se acostumar com o barulho.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">💬</span><h3>Lado a lado</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">I used to live in London.</span><span class="arr">→</span><span class="pt">Eu morava em Londres (antes).</span></p><p class="ex"><span class="en">I'm used to living alone.</span><span class="arr">→</span><span class="pt">Estou acostumado a morar sozinho.</span></p><p class="ex"><span class="en">I'm getting used to living alone.</span><span class="arr">→</span><span class="pt">Estou me acostumando a morar sozinho.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">📌</span><h3>Negativa e pergunta</h3></div>
+          <div class="sec-body"><b>didn't use to</b> · <b>Did you use to…?</b> (sem "d" no segundo).</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>I'm used to wake up early.</span></p><p class="line ok"><span class="mk v">✓</span><span>I'm used to waking up early.</span></p><p class="line err"><span class="mk x">✗</span><span>I use to go (hábito passado)</span></p><p class="line ok"><span class="mk v">✓</span><span>I used to go</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">He ___ (play) football when he was young. [hábito]</span></li><li><span class="q">I'm not used to ___ (drive) on the left.</span></li><li><span class="q">She'll ___ ___ ___ the weather. [se acostumar]</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> used to play  ·  <b>2.</b> driving  ·  <b>3.</b> get used to</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-9" style="--card-acc:#3B7EA1">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">09</div>
+        <div class="titles">
+          <h2>Future Forms</h2>
+          <p class="sub">will, going to, continuous e mais</p>
+        </div>
+        <span class="level level-B2">B2</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>O inglês tem várias formas de futuro. A escolha revela a sua <b>intenção</b>: previsão, plano ou arranjo.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>will</h3></div>
+          <div class="sec-body">Decisão na hora, previsão, promessa, oferta.<br><i>I'll help you. · It will rain.</i></div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🎯</span><h3>going to</h3></div>
+          <div class="sec-body">Plano já decidido + previsão com evidência.<br><i>I'm going to study tonight. · Look — it's going to rain.</i></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">📅</span><h3>present continuous</h3></div>
+          <div class="sec-body">Compromissos com hora e lugar marcados.<br><i>I'm meeting Ana at 6.</i></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">🕐</span><h3>present simple</h3></div>
+          <div class="sec-body">Horários fixos (agenda, transporte).<br><i>The train leaves at 9.</i></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">⏳</span><h3>perfect / continuous</h3></div>
+          <div class="sec-body"><b>will have done</b> – concluído antes de um momento.<br><b>will be doing</b> – em andamento.<br><i>By 2030 I'll have graduated. · This time tomorrow I'll be flying.</i></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>When I will arrive…</span></p><p class="line ok"><span class="mk v">✓</span><span>When I arrive…</span></p><p class="note">Nada de "will" depois de when / if / as soon as.</p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">Look at those clouds! It ___ rain.</span></li><li><span class="q">The film ___ (start) at 8.</span></li><li><span class="q">This time next week I ___ ___ on a beach. [em andamento]</span></li><li><span class="q">I ___ (call) you when I ___ (get) home.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> is going to  ·  <b>2.</b> starts  ·  <b>3.</b> will be lying / relaxing  ·  <b>4.</b> will call / get</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-10" style="--card-acc:#8B6DB0">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">10</div>
+        <div class="titles">
+          <h2>Inversion for Emphasis</h2>
+          <p class="sub">Advérbio negativo no início → inversão</p>
+        </div>
+        <span class="level level-C1">C1</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>Colocar um <b>advérbio negativo</b> no começo força a <b>inversão</b> sujeito-verbo (como numa pergunta). Soa formal e enfático.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>Gatilhos</h3></div>
+          <div class="sec-body">Never, Rarely, Seldom, Hardly, Scarcely, No sooner, Not only, Little, Only then, Under no circumstances, Not until.</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Como fazer</h3></div>
+          <div class="sec-body">advérbio negativo + <b>auxiliar + sujeito + verbo</b>.<br><i>Never <b>have I</b> seen such a thing.</i></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">Not only did he lie, but he also cheated.</span><span class="arr">→</span><span class="pt">Ele não só mentiu, como também trapaceou.</span></p><p class="ex"><span class="en">Hardly had I arrived when it started.</span><span class="arr">→</span><span class="pt">Mal cheguei e já começou.</span></p><p class="ex"><span class="en">No sooner had she left than he called.</span><span class="arr">→</span><span class="pt">Assim que ela saiu, ele ligou.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">🔀</span><h3>Condicionais invertidas</h3></div>
+          <div class="sec-body"><b>Had I known</b>, I'd have helped. (= If I had known)<br><b>Should you need</b> help, call me. (= If you should need)</div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">🎩</span><h3>Registro</h3></div>
+          <div class="sec-body">Formal, literário e enfático. Perfeito para <b>writing</b> de exame; evite em conversa casual.</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>Never I have seen…</span></p><p class="line ok"><span class="mk v">✓</span><span>Never have I seen…</span></p><p class="line err"><span class="mk x">✗</span><span>No sooner I arrived…</span></p><p class="line ok"><span class="mk v">✓</span><span>No sooner had I arrived…</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">I have never felt so happy. → Never…</span></li><li><span class="q">She had hardly sat down when the phone rang. → Hardly…</span></li><li><span class="q">If you had told me, I would have come. → Had…</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> Never have I felt so happy.  ·  <b>2.</b> Hardly had she sat down when the phone rang.  ·  <b>3.</b> Had you told me, I would have come.</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-11" style="--card-acc:#E76F51">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">11</div>
+        <div class="titles">
+          <h2>Cleft Sentences</h2>
+          <p class="sub">Dividir a frase para dar ênfase</p>
+        </div>
+        <span class="level level-C1">C1</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>As <b>frases clivadas</b> dividem uma ideia em duas partes para destacar um elemento (It-clefts e Wh-clefts).</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>It-cleft</h3></div>
+          <div class="sec-body"><b>It + be + foco + that/who…</b><br><p class="ex"><span class="en">It was Ana who called.</span><span class="arr">→</span><span class="pt">Foi a Ana que ligou.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🔧</span><h3>Wh-cleft</h3></div>
+          <div class="sec-body"><b>What + oração + be + foco</b><br><p class="ex"><span class="en">What I need is a break.</span><span class="arr">→</span><span class="pt">O que eu preciso é de uma pausa.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">🎯</span><h3>Por que usar</h3></div>
+          <div class="sec-body">Destacar quem / o quê / quando; corrigir ou contrastar uma informação; dar peso emocional.</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">It was in 2020 that we met.</span><span class="arr">→</span><span class="pt">Foi em 2020 que nos conhecemos.</span></p><p class="ex"><span class="en">What surprised me was his honesty.</span><span class="arr">→</span><span class="pt">O que me surpreendeu foi a honestidade dele.</span></p><p class="ex"><span class="en">The thing I love is the silence.</span><span class="arr">→</span><span class="pt">O que eu amo é o silêncio.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">🔁</span><h3>Variações</h3></div>
+          <div class="sec-body"><b>All (that) I want is…</b> · <b>The person who…</b> · <b>The reason why…</b></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>It was Ana which called.</span></p><p class="line ok"><span class="mk v">✓</span><span>It was Ana who called.</span></p><p class="note">Pessoas → who. Coisas → that/which.</p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">[John] broke the window. → It…</span></li><li><span class="q">I want [some peace]. → What…</span></li><li><span class="q">We met [in Paris]. → It…</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> It was John who broke the window.  ·  <b>2.</b> What I want is some peace.  ·  <b>3.</b> It was in Paris that we met.</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-12" style="--card-acc:#D96BA0">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">12</div>
+        <div class="titles">
+          <h2>Unreal Past</h2>
+          <p class="sub">wish, if only, would rather, it's time</p>
+        </div>
+        <span class="level level-C1">C1</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>Usamos formas do <b>passado</b> para falar de situações <b>irreais</b> ou de desejos no presente e futuro.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⭐</span><h3>wish + past simple</h3></div>
+          <div class="sec-body">Desejo sobre o presente (irreal agora).<br><p class="ex"><span class="en">I wish I knew.</span><span class="arr">→</span><span class="pt">Queria saber (mas não sei).</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">⏪</span><h3>wish + past perfect</h3></div>
+          <div class="sec-body">Arrependimento do passado.<br><p class="ex"><span class="en">I wish I had studied.</span><span class="arr">→</span><span class="pt">Queria ter estudado.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">🔁</span><h3>wish + would</h3></div>
+          <div class="sec-body">Reclamação / desejo de mudança de comportamento.<br><p class="ex"><span class="en">I wish you would listen.</span><span class="arr">→</span><span class="pt">Queria que você escutasse.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">💥</span><h3>if only</h3></div>
+          <div class="sec-body">Versão mais enfática de "wish".<br><p class="ex"><span class="en">If only I hadn't said that.</span><span class="arr">→</span><span class="pt">Se ao menos eu não tivesse dito isso.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">🕐</span><h3>would rather / it's time</h3></div>
+          <div class="sec-body"><i>I'd rather you didn't smoke. · It's time we left. · It's (high) time you studied.</i> (passado com sentido presente)</div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>I wish I would know.</span></p><p class="line ok"><span class="mk v">✓</span><span>I wish I knew.</span></p><p class="line err"><span class="mk x">✗</span><span>It's time we leave.</span></p><p class="line ok"><span class="mk v">✓</span><span>It's time we left.</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">I wish I ___ (be) taller.</span></li><li><span class="q">If only I ___ (not/eat) so much!</span></li><li><span class="q">It's time you ___ (go) to bed.</span></li><li><span class="q">I'd rather you ___ (not/tell) her.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> were  ·  <b>2.</b> hadn't eaten  ·  <b>3.</b> went  ·  <b>4.</b> didn't tell</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-13" style="--card-acc:#3E9C6D">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">13</div>
+        <div class="titles">
+          <h2>Discourse Markers & Linking</h2>
+          <p class="sub">Conectar ideias com coesão</p>
+        </div>
+        <span class="level level-C1">C1</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>Os <b>conectores</b> organizam ideias e mostram a relação entre elas — essenciais para fluência e writing coeso.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">➕</span><h3>Adição / ênfase</h3></div>
+          <div class="sec-body">moreover, furthermore, in addition, what's more, besides</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">↔️</span><h3>Contraste</h3></div>
+          <div class="sec-body">however, nevertheless, nonetheless, on the other hand, whereas, although, despite / in spite of</div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">➡️</span><h3>Causa / consequência</h3></div>
+          <div class="sec-body">therefore, thus, consequently, as a result, hence, owing to, due to</div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">📋</span><h3>Estruturar / reformular</h3></div>
+          <div class="sec-body">firstly, to begin with, in other words, that is to say, to sum up, all in all, on the whole</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">Despite the rain, we went out.</span><span class="arr">→</span><span class="pt">Apesar da chuva, saímos.</span></p><p class="ex"><span class="en">She was tired; nevertheless, she finished.</span><span class="arr">→</span><span class="pt">Ela estava cansada; ainda assim, terminou.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>Despite of the rain…</span></p><p class="line ok"><span class="mk v">✓</span><span>Despite the rain… / In spite of the rain…</span></p><p class="note"><b>Although</b> + sujeito + verbo. <b>Despite</b> + substantivo ou -ing.</p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">___ the traffic, we arrived on time. (despite / although)</span></li><li><span class="q">He studied hard; ___, he failed. (however / therefore)</span></li><li><span class="q">She's smart; ___, she's kind. (moreover / whereas)</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> Despite  ·  <b>2.</b> however  ·  <b>3.</b> moreover</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-14" style="--card-acc:#CF9126">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">14</div>
+        <div class="titles">
+          <h2>Advanced Modals in the Past</h2>
+          <p class="sub">modal + have + particípio</p>
+        </div>
+        <span class="level level-C1">C1</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p><b>modal + have + past participle</b> comenta o passado: dedução, crítica, arrependimento ou possibilidade não realizada.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">🔎</span><h3>Dedução</h3></div>
+          <div class="sec-body"><b>must have</b> (certeza sim), <b>can't/couldn't have</b> (certeza não), <b>might/may/could have</b> (talvez).<br><i>He must have left.</i></div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">🗣️</span><h3>Crítica / conselho tardio</h3></div>
+          <div class="sec-body"><b>should have / shouldn't have</b> + particípio.<br><p class="ex"><span class="en">You should have called.</span><span class="arr">→</span><span class="pt">Você deveria ter ligado.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">🚪</span><h3>Possibilidade não realizada</h3></div>
+          <div class="sec-body"><b>could have / would have</b>.<br><p class="ex"><span class="en">I could have won, but I gave up.</span><span class="arr">→</span><span class="pt">Eu poderia ter ganhado, mas desisti.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">⚖️</span><h3>needn't have × didn't need to</h3></div>
+          <div class="sec-body"><b>needn't have done</b> = fez, mas não precisava.<br><b>didn't need to</b> = não precisava (e talvez nem fez).<br><i>You needn't have cooked.</i></div>
+        </div>
+        <div class="sec" style="--acc:#2E9B9B;--tint:#E4F4F4">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">💬</span><h3>Mais exemplos</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">She might have forgotten.</span><span class="arr">→</span><span class="pt">Ela pode ter esquecido.</span></p><p class="ex"><span class="en">They must have been asleep.</span><span class="arr">→</span><span class="pt">Eles deviam estar dormindo.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>I should of gone.</span></p><p class="line ok"><span class="mk v">✓</span><span>I should have gone.</span></p><p class="line err"><span class="mk x">✗</span><span>He must left.</span></p><p class="line ok"><span class="mk v">✓</span><span>He must have left.</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">The ground is wet — it ___ ___ (rain). [dedução]</span></li><li><span class="q">You ___ ___ ___ (tell) me! I'm angry. [crítica]</span></li><li><span class="q">We ___ ___ (win), but we didn't try. [não realizada]</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> must have rained  ·  <b>2.</b> should have told  ·  <b>3.</b> could have won</p></details>
+      </div>
+    </article>
+    <article class="card" id="card-15" style="--card-acc:#2E9B9B">
+      <div class="spiral" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="tape" aria-hidden="true"></span>
+      <header class="card-head">
+        <div class="idx" aria-hidden="true">15</div>
+        <div class="titles">
+          <h2>Collocations & Idioms</h2>
+          <p class="sub">Soar natural no nível avançado</p>
+        </div>
+        <span class="level level-C1">C1</span>
+      </header>
+      <div class="concept"><span class="concept-tag">Conceito central</span><p>No avançado, soar natural depende de <b>combinações fixas</b> de palavras (collocations) e <b>expressões idiomáticas</b>.</p></div>
+      <div class="sections">
+        <div class="sec" style="--acc:#3E9C6D;--tint:#E8F5EE">
+          <div class="sec-head"><span class="badge">1</span><span class="sec-ico">⚙️</span><h3>make × do</h3></div>
+          <div class="sec-body"><b>make</b> a decision / mistake / effort / progress.<br><b>do</b> homework / business / research / your best.</div>
+        </div>
+        <div class="sec" style="--acc:#3B7EA1;--tint:#E7F1F7">
+          <div class="sec-head"><span class="badge">2</span><span class="sec-ico">💪</span><h3>Collocations fortes</h3></div>
+          <div class="sec-body">heavy rain, strong coffee, deeply concerned, highly likely, a golden opportunity, meet a deadline, take a risk</div>
+        </div>
+        <div class="sec" style="--acc:#8B6DB0;--tint:#F0EAF7">
+          <div class="sec-head"><span class="badge">3</span><span class="sec-ico">🔗</span><h3>Verbos comuns</h3></div>
+          <div class="sec-body"><b>take</b> part / place / for granted · <b>get</b> on with / rid of · <b>pay</b> attention / a visit</div>
+        </div>
+        <div class="sec" style="--acc:#CF9126;--tint:#FBF2DF">
+          <div class="sec-head"><span class="badge">4</span><span class="sec-ico">🎭</span><h3>Idioms úteis</h3></div>
+          <div class="sec-body"><b>a piece of cake</b> → moleza<br><b>once in a blue moon</b> → raramente<br><b>hit the nail on the head</b> → acertar em cheio<br><b>the ball is in your court</b> → a decisão é sua</div>
+        </div>
+        <div class="sec" style="--acc:#E76F51;--tint:#FCEDE8">
+          <div class="sec-head"><span class="badge">5</span><span class="sec-ico">💬</span><h3>Exemplos com tradução</h3></div>
+          <div class="sec-body"><p class="ex"><span class="en">Let's take a different approach.</span><span class="arr">→</span><span class="pt">Vamos adotar uma abordagem diferente.</span></p><p class="ex"><span class="en">I'm deeply grateful.</span><span class="arr">→</span><span class="pt">Sou profundamente grato.</span></p></div>
+        </div>
+        <div class="sec" style="--acc:#D64545;--tint:#FBEAEA">
+          <div class="sec-head"><span class="badge">6</span><span class="sec-ico">⚠️</span><h3>Erro comum</h3></div>
+          <div class="sec-body"><p class="line err"><span class="mk x">✗</span><span>do a mistake / make homework</span></p><p class="line ok"><span class="mk v">✓</span><span>make a mistake / do homework</span></p><p class="line err"><span class="mk x">✗</span><span>strong rain</span></p><p class="line ok"><span class="mk v">✓</span><span>heavy rain</span></p></div>
+        </div></div>
+      
+      <div class="exercise">
+        <div class="ex-head"><span class="ex-ico">📝</span><h3>Mini-exercício</h3></div>
+        <ol class="ex-list"><li><span class="q">___ a decision.</span></li><li><span class="q">___ your homework.</span></li><li><span class="q">___ progress.</span></li><li><span class="q">___ business.</span></li></ol>
+        <details class="answers"><summary>Ver respostas</summary><p><b>1.</b> make  ·  <b>2.</b> do  ·  <b>3.</b> make  ·  <b>4.</b> do</p></details>
+      </div>
+    </article>
+<p class="foot">✦ Bons estudos! Toque em "Ver respostas" para conferir cada exercício. ✦</p>
+</div>
+<script>
+// No print, abre todas as respostas automaticamente
+window.addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+</script>
+</body>
+</html>
